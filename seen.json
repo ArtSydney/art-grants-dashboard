@@ -4673,22 +4673,25 @@
     "source": "Artsoz prize registry",
     "title": "Archibald Prize",
     "link": "https://www.artgallery.nsw.gov.au/prizes/archibald/",
-    "summary": "No visual art form detected.",
-    "relevant": false,
+    "summary": "Location: NSW, Australia. Medium: Portrait. Type: Portrait. Tags: portrait, major, AGNSW. Archibald Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936 1935 1934 1933 1932 1931 1930 1929 1928 1927 1926 1925 1924 1923 1922 1921",
+    "relevant": true,
     "english": true,
-    "category": "Other",
-    "au_eligibility": "unclear",
-    "location_scope": "Unknown",
+    "category": "Prize",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
     "eligibility_note": "",
     "deadline": "",
     "amount": "",
     "entry_fee": "",
+    "description": "",
     "curator": "",
     "judge": "",
-    "art_forms": [],
+    "art_forms": [
+      "Visual Arts"
+    ],
     "first_seen": "2026-08-09",
     "closing_soon_sent": false,
-    "status": "suppressed"
+    "status": "active"
   },
   "f3ca72511b30510a00932763312efb81c8ab0eb4": {
     "id": "f3ca72511b30510a00932763312efb81c8ab0eb4",
@@ -4717,7 +4720,7 @@
     "source": "Artsoz prize registry",
     "title": "Wynne Prize",
     "link": "https://www.artgallery.nsw.gov.au/prizes/wynne/",
-    "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+    "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Wynne Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936 1935 1934 1933 1932 1931 1930 1929 1928 1927 1926 1925 1924 1923 1922 1921 1920 1919 1918 1917 1916 1915 1914 1913 1912 1911 1910 1909 1908 1907 1906 1905 1904 1903 1902 1901 1900 1899 1898 1897",
     "relevant": true,
     "english": true,
     "category": "Prize",
@@ -4727,7 +4730,7 @@
     "deadline": "",
     "amount": "",
     "entry_fee": "",
-    "description": "Client Challenge A required part of this site couldn’t load.",
+    "description": "",
     "curator": "",
     "judge": "",
     "art_forms": [
@@ -4872,7 +4875,7 @@
     "source": "Artsoz prize registry",
     "title": "Glover Prize",
     "link": "https://www.johnglover.com.au/",
-    "summary": "No visual art form detected.",
+    "summary": "Deadline passed.",
     "relevant": false,
     "english": true,
     "category": "Other",
@@ -11376,7 +11379,7 @@
     ],
     "first_seen": "2026-09-03",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "21cbbc3f8a01cf4a2f7b7e08e1ea0977f62464ce": {
     "id": "21cbbc3f8a01cf4a2f7b7e08e1ea0977f62464ce",
@@ -17137,7 +17140,7 @@
     ],
     "first_seen": "2026-08-30",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "f9acee2526f11d26f7c1fc92273587d43d89ad38": {
     "id": "f9acee2526f11d26f7c1fc92273587d43d89ad38",
@@ -19421,7 +19424,7 @@
     ],
     "first_seen": "2026-09-24",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "9c668b68fb54dc3845b1e011468e68d1d433871f": {
     "id": "9c668b68fb54dc3845b1e011468e68d1d433871f",
@@ -19904,7 +19907,7 @@
     ],
     "first_seen": "2026-09-25",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "d9aa54900fadaf67d49650b613da09d03bcfd638": {
     "id": "d9aa54900fadaf67d49650b613da09d03bcfd638",
@@ -24403,7 +24406,7 @@
     ],
     "first_seen": "2026-10-08",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "ffd31098a3d5906e9006b7db11188013633ea910": {
     "id": "ffd31098a3d5906e9006b7db11188013633ea910",
@@ -24609,7 +24612,7 @@
     ],
     "first_seen": "2026-08-09",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "dd8dcce90f5055b0e8357e3fb1bc8f3d47b731f5": {
     "id": "dd8dcce90f5055b0e8357e3fb1bc8f3d47b731f5",
@@ -26449,7 +26452,7 @@
     ],
     "first_seen": "2026-10-19",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "2afec37103c8247abce0199b10ed2d1cecb509ef": {
     "id": "2afec37103c8247abce0199b10ed2d1cecb509ef",
@@ -30398,6 +30401,120 @@
     "closing_soon_sent": false,
     "status": "active"
   },
+  "0c001b8edb26b8339b9aaa92451cf37c555432ad": {
+    "id": "0c001b8edb26b8339b9aaa92451cf37c555432ad",
+    "source": "Creative Australia",
+    "title": "Arts Business: First Nations Business and Digital Development Fund",
+    "link": "https://creative.gov.au/investments-opportunities/arts-business-first-nations-business-and-digital-development-fund",
+    "summary": "Arts Business: First Nations Business and Digital Development Fund | Creative Australia Skip to main content Community arts and cultural development Dance Emerging and experimental arts First Nations Arts Literature Multi-art form Music Theatre Visual Arts Open Arts Business: First Nations Business and Digital Development Fund Grants of $10,000 to $50,000 help First Nations artists, businesses and workforces grow and build skills to use digital tools and technology (digital capability). This fund brings together Arts Business: First Nations Development Fund and Uplift: Digital Skills Program. Bringing them together gives applicants one place to find business and digital development support. Apply now Arts Business: First Nations Business and Digital Development Fund Key Dates Opening date : Tuesday 1 December 2026 Closing date : Tuesday 2 February 2027 at 3pm AEDT Notification date : 9 April 2027 Projects can start on or after 1 June 2027. You must finish your project within 12 months of your proposed start date. Contact If you need advice about applying, contact: Michael Geia, Project Manager, First Nations Arts and Culture Phone : 02 9215 9069 Email : michael.geia@creative.gov.au How to apply Please note : If you are using our online application system (Application Management System) for the first time, register well before the closing date. Registration can take up to two business days. Apply now About the opportunity First Nations artists, creative workers, groups and small First Nations-led organisations and businesses can apply. Funding can help strengthen your arts practice, business, workforce and skills to use digital tools and technology (digital capability). Funding supports development at different stages. You might build business skills, learn new digital skills or explore new opportunities. Activities can include planning, training, mentoring, marketing, reaching audiences and selling online. The funding can also support workshops, learning through work with industry professionals (industry placements), and equipment directly linked to your development activities. See ‘What can the funding be used for?’ for more examples. Choose development activities that suit your practice, business or organisation and support your longer-term goals. Expand all Collapse all Eligibility Who can apply Individuals must: be a First Nations artist or creative worker, hold Australian citizenship or permanent residency, live in Australia, be a sole trader. Groups must: be made up of First Nations artists or creative workers, meet the Australian citizenship or permanent residency requirements, be based in Australia, have an appropriate sole trader or group partnership arrangement. Organisations must: be First Nations-led, have 51% or more Aboriginal and/or Torres Strait Islander representation on its governing body (for example, its board or management committee), be a small business or micro-organisation, have staff working no more than the combined hours of 5 full-time staff (5 full-time equivalent, or FTE), be based in Australia. Eligible artforms Applicants may work across eligible art forms such as: community arts and cultural development dance emerging and experimental arts First Nations arts and culture literature, including authors and illustrators multi-art form music, excluding contemporary music as per Music Australia’s definition (see ‘Who can’t apply?’ section below for more information) theatre visual arts. Screen and film activities We can support screen-based art, but we do not usually support activities related to feature films, television or documentaries. For these activities, see Screen Australia, the Australian Government’s main agency supporting Australian screen production. Eligible activities may involve: video sound games virtual reality augmented reality immersive technologies digital production. Project eligibility All applicants must: request between $10,000 and $50,000 in funding finish the funded activity ",
+    "relevant": true,
+    "english": true,
+    "category": "Grant",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "2026-12-01",
+    "amount": "$10,000",
+    "entry_fee": "",
+    "description": "Grants of $10,000 to $50,000 help First Nations artists, businesses and workforces grow and build skills to use digital tools and technology (digital capability).",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Illustration",
+      "Installation"
+    ],
+    "first_seen": "2026-12-01",
+    "closing_soon_sent": true,
+    "status": "active"
+  },
+  "512640819f685ff0fc602b8ad0f787538c93c145": {
+    "id": "512640819f685ff0fc602b8ad0f787538c93c145",
+    "source": "Artshow.com Competitions",
+    "title": "Plein Air in the Smokies - Townsend, TN",
+    "link": "https://artshow.com/juriedshows/South.html#639310377763503226",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "11f55524475c95f0ec4cf7e4fa3f6987753f8329": {
+    "id": "11f55524475c95f0ec4cf7e4fa3f6987753f8329",
+    "source": "art-prizes.com",
+    "title": "St Columba's Art Prize",
+    "link": "https://www.art-prizes.com/ArtPrize/St-Columbas-Art-Prize",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "50eb409d65943c9843b0fb8cc8083e7ab9fc1c77": {
+    "id": "50eb409d65943c9843b0fb8cc8083e7ab9fc1c77",
+    "source": "art-prizes.com",
+    "title": "Milburn Art Prize",
+    "link": "https://www.art-prizes.com/ArtPrize/Milburn-Art-Prize",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "df6c7500efde8aafbce43e5d7a7a115b5d448b3e": {
+    "id": "df6c7500efde8aafbce43e5d7a7a115b5d448b3e",
+    "source": "art-prizes.com",
+    "title": "Poimena Prize for Abstraction",
+    "link": "https://www.art-prizes.com/ArtPrize/Poimena-Prize-for-Abstraction",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
   "__dedup_index__": {
     "groups|individuals|projects": "4439cb5a1c925e23fb1aa01e2d15c80c31b355cd",
     "organisations|projects": "e6947355bb5328d438d35fc183543288ff2f3835",
@@ -31443,6 +31560,11 @@
     "accelerator|community|district|improvement": "0d8ef9a7799eae7d65e8c0f8db66586d0d00c8fa",
     "lanterns|light|performers|wanted": "61ad60657beaa1630256849bbd836436742c9650",
     "affection|objects": "0bcbd898d44f922ef71e7b9d897f0021cea2c767",
-    "gallery|grid|photo|photography|year": "aed8dd716967c3cf88658d3f4ae0a6465e0953d0"
+    "gallery|grid|photo|photography|year": "aed8dd716967c3cf88658d3f4ae0a6465e0953d0",
+    "business|development|digital|first|fund|nations": "0c001b8edb26b8339b9aaa92451cf37c555432ad",
+    "air|in|plein|smokies|tn|townsend": "512640819f685ff0fc602b8ad0f787538c93c145",
+    "columba|s|st": "11f55524475c95f0ec4cf7e4fa3f6987753f8329",
+    "milburn": "50eb409d65943c9843b0fb8cc8083e7ab9fc1c77",
+    "abstraction|poimena": "df6c7500efde8aafbce43e5d7a7a115b5d448b3e"
   }
 }
