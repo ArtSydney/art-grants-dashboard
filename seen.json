@@ -21492,7 +21492,7 @@
       "Visual Arts"
     ],
     "first_seen": "2026-10-02",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "a0f8b62fd91e0863e99d4beb3f4380d5524e88a2": {
@@ -23798,7 +23798,7 @@
       "Visual Arts"
     ],
     "first_seen": "2026-10-07",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "f9479c04b228a901ecbea567cece4b4186ce8fb3": {
@@ -29149,7 +29149,7 @@
       "Visual Arts"
     ],
     "first_seen": "2026-11-14",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "66bd7f00da45dd8b6e9aee5b40fc1a72cfed68a2": {
@@ -30537,6 +30537,75 @@
     "closing_soon_sent": false,
     "status": "suppressed"
   },
+  "9f832493652749de6b7124cbfa6e0b447d83ad88": {
+    "id": "9f832493652749de6b7124cbfa6e0b447d83ad88",
+    "source": "Artshow.com Competitions",
+    "title": "Left Coast Annual Juried Exhibition - Pacifica, CA",
+    "link": "https://artshow.com/juriedshows/West.html#639318831906917403",
+    "summary": "Dropped: US/EU-only competition.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-03",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "8ede10ac203c64ca32b7abcbc51151b87d1a3fd9": {
+    "id": "8ede10ac203c64ca32b7abcbc51151b87d1a3fd9",
+    "source": "Artshow.com Competitions",
+    "title": "December Salon Art Prize - Online",
+    "link": "https://artshow.com/juriedshows/NA.html#639317144330441343",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-12-03",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "ae4ecf065336229839b35f937d0968a3d1ab9241": {
+    "id": "ae4ecf065336229839b35f937d0968a3d1ab9241",
+    "source": "art-prizes.com",
+    "title": "Strathnairn Arts Artist in Residence (2027/2028)",
+    "link": "https://www.art-prizes.com/ArtPrize/Strathnairn-Arts-Artist-in-Residence-20272028",
+    "summary": "Deadline: 31/12/2026. Opens: 03/12/2026. Location: ACT, Australia. Eligibility: National and International Entries Allowed. Genre: Residency",
+    "relevant": true,
+    "english": true,
+    "category": "Residency",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2026-12-03",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
   "__dedup_index__": {
     "groups|individuals|projects": "4439cb5a1c925e23fb1aa01e2d15c80c31b355cd",
     "organisations|projects": "e6947355bb5328d438d35fc183543288ff2f3835",
@@ -31588,6 +31657,9 @@
     "columba|s|st": "11f55524475c95f0ec4cf7e4fa3f6987753f8329",
     "milburn": "50eb409d65943c9843b0fb8cc8083e7ab9fc1c77",
     "abstraction|poimena": "df6c7500efde8aafbce43e5d7a7a115b5d448b3e",
-    "18th|abstract|form|free|online": "82ce1d057e40d65fdd7e30dc026909813494dffd"
+    "18th|abstract|form|free|online": "82ce1d057e40d65fdd7e30dc026909813494dffd",
+    "ca|coast|juried|left|pacifica": "9f832493652749de6b7124cbfa6e0b447d83ad88",
+    "december|online|salon": "8ede10ac203c64ca32b7abcbc51151b87d1a3fd9",
+    "in|residence|strathnairn": "ae4ecf065336229839b35f937d0968a3d1ab9241"
   }
 }
