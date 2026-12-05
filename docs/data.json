@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T07:16:19+11:00",
-  "count": 326,
-  "total": 539,
+  "generated": "2026-12-05T12:41:02+11:00",
+  "count": 330,
+  "total": 542,
   "disciplines": [
     "Painting",
     "Drawing",
@@ -20,56 +20,6 @@
     "Multidisciplinary"
   ],
   "items": [
-    {
-      "id": "1441b2daac353c01da6af1c33048e48e69146fba",
-      "source": "Artshow.com International",
-      "title": "93rd Annual International Exhibition of Fine Art in Miniature - Rockville, MD",
-      "link": "https://artshow.com/juriedshows/Northeast.html#639160008824581758",
-      "summary": "$8,000 in awards. Deadline: Sep 5, 2026",
-      "relevant": true,
-      "english": true,
-      "category": "Other",
-      "au_eligibility": "unclear",
-      "location_scope": "International",
-      "eligibility_note": "",
-      "deadline": "2026-09-05",
-      "amount": "$8,000",
-      "entry_fee": "Members: $35. Non-members: mail in art - $55; hand deliver art - $40.",
-      "description": "The Miniature Painters, Sculptors & Gravers Society of Washington, D.C. is seeking entries for their annual juried art exhibition featuring original miniature works in traditional media, prints, or sculptures. The exhibition offers $8,000 in awards and requires all works to be for sale.",
-      "curator": "",
-      "judge": "",
-      "art_forms": [
-        "Visual Arts"
-      ],
-      "first_seen": "2026-08-09",
-      "closing_soon_sent": true,
-      "status": "closed"
-    },
-    {
-      "id": "76b1efbe455b9ddd6b0e1d37715243614777f108",
-      "source": "BNE Art: Opportunities",
-      "title": "Exhibit with Incinerator Gallery",
-      "link": "https://bneart.com/exhibit-with-incinerator-gallery/",
-      "summary": "Deadline: September 5. Exhibit with Incinerator Gallery – BNE ART - Brisbane Art Guide Skip to content Menu Exhibit with Incinerator Gallery Deadline: Deadline: September 5 Incinerator Gallery is a platform for unique cultural experiences that connect society through art and design. Share a proposal to exhibit at Incinerator in 2027. Established in 2011 in Aberfeldie, near the Mirrangbamurn/Maribyrnong River, Incinerator Gallery encourages social interaction, discovery, knowledge sharing, learning and development. It welcomes communities, art professionals, students and people of all ages with an interest in art, design and architecture. Housed within the iconic Essendon Incinerator, designed by Marion Mahony Griffin and Walter Burley Griffin, the gallery offers a range of distinctive spaces that invite creative response and engagement. The call-out to exhibit in 2027 at Incinerator Gallery presents an opportunity for artists with a connection to the area, Moonee Valley and the wider Kulin Nation, to apply for exhibition opportunities in The Atrium, Main Gallery or Boadle Hall. Applications are welcome from solo artists, curators and collectives. Key themes for the annual program: Circular economy of materials and clever reuse in design Sustainability Connection to Wurundjeri Woi-wurrung place Day/night activations Participatory practice and installation Successful applicants will receive: An artist or curatorial fee to exhibit, based on NAVA rates ($928–$5,555) A 7–12 week exhibition in one of three galleries across the Incinerator complex Curatorial assistance Marketing support A public program development opportunity An official opening alongside other exhibitions For all EOI information, eligibility criteria and how to apply, please visit the website. https://incineratorgallery.com.au/call-for-proposals-awards 0392431750 incinerator@mvcc.vic.gov.au",
-      "relevant": true,
-      "english": true,
-      "category": "Other",
-      "au_eligibility": "eligible",
-      "location_scope": "Australia",
-      "eligibility_note": "",
-      "deadline": "2026-09-05",
-      "amount": "$928",
-      "entry_fee": "",
-      "description": "Incinerator Gallery is a platform for unique cultural experiences that connect society through art and design.",
-      "curator": "",
-      "judge": "",
-      "art_forms": [
-        "Installation"
-      ],
-      "first_seen": "2026-08-22",
-      "closing_soon_sent": true,
-      "status": "closed"
-    },
     {
       "id": "5b04447fa6962e1a4704532df607cf338090659e",
       "source": "Neon Marketplace",
@@ -5492,7 +5442,7 @@
       ],
       "first_seen": "2026-11-30",
       "closing_soon_sent": true,
-      "status": "active"
+      "status": "closed"
     },
     {
       "id": "2bb83761d86de39187df162587ba19595f42b041",
@@ -6388,6 +6338,31 @@
       "status": "active"
     },
     {
+      "id": "5405c58b58d5e20c1d06e2c46a123f4ca9111992",
+      "source": "Neon Marketplace",
+      "title": "2027 NAIDOC Grants Program",
+      "link": "https://www.neonmarketplace.nsw.gov.au/opportunity/nd/2027-naidoc-grants-program",
+      "summary": "Neon Marketplace | 2027 NAIDOC Grants Program Opportunity 2027 NAIDOC Grants Program Grants for Aboriginal and Torres Strait Islander communities and supporting organisations across Australia. Opportunity closes 14 Jan 2027 Connect with Neon Marketplace NAIDOC Grants Program Enquiries only (please do not submit your application here) Get in touch Connect with Neon Marketplace NAIDOC Grants Program Enquiries only (please do not submit your application here) Get in touch Connect with Neon Marketplace NAIDOC Grants Program Enquiries only (please do not submit your application here) Get in touch National Indigenous Australian Agency (NIAA) date Applications close at 3:00pm (AEDT) on 14 January 2027 Details NAIDOC Local Grants support activities held for NAIDOC Week (4-11 July 2027) that celebrate First Nations histories, cultures, achievements and their continuing contribution to our country and Australian society. NAIDOC Local Grants provide a contribution towards the cost of NAIDOC activities and are not expected to cover the full running costs of an event. Most grants will be awarded for $10,000 or less. Activities must meet the objectives of the NAIDOC Local Grants Opportunity, which are to: support the expression, engagement and revitalisation of First Nations cultures celebrate the history, culture and achievements of First Nations people increase First Nations peoples’ participation in the social and economic life of Australia promote broader understanding and acceptance of the unique place of First Nations cultures in Australian society. Events and activities could include: family fun days arts based activities, including design work, painting, dancing, crafts and storytelling cultural activities, including Welcome to Country Elders’ activities bush tucker and other community cooking activities NAIDOC themed sporting activities or competitions activities that actively promote reconciliation activities that promote heathy outcomes for First Nations people. How to",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "eligible",
+      "location_scope": "Australia",
+      "eligibility_note": "",
+      "deadline": "2027-01-14",
+      "amount": "$10,000",
+      "entry_fee": "",
+      "description": "2027 NAIDOC Grants Program Opportunity 2027 NAIDOC Grants Program Grants for Aboriginal and Torres Strait Islander communities and supporting organisations across Australia.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting"
+      ],
+      "first_seen": "2026-12-05",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
       "id": "c801cb17d1058da3fb7de0f4545c0ab785fa26f4",
       "source": "BNE Art: Opportunities",
       "title": "Nillumbik Prize for Contemporary Art 2027",
@@ -6484,6 +6459,31 @@
         "Visual Arts"
       ],
       "first_seen": "2026-11-28",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "26e471cca42323a93a7c57e93c6d6addd0e4e6cc",
+      "source": "Artshow.com Competitions",
+      "title": "13th International Call for Contemporary Photography - Providence, RI",
+      "link": "https://artshow.com/juriedshows/Northeast.html#639318975802895318",
+      "summary": "$475 in awards. Deadline: Jan 23, 2027",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "2027-01-23",
+      "amount": "$475",
+      "entry_fee": "",
+      "description": "",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Photography"
+      ],
+      "first_seen": "2026-12-05",
       "closing_soon_sent": false,
       "status": "active"
     },
@@ -7037,6 +7037,81 @@
         "Installation"
       ],
       "first_seen": "2026-11-30",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "b156d4fa98d3bb965dfee2d18066ecd5db2e7b86",
+      "source": "Neon Marketplace",
+      "title": "Burwood Community Development Grants 2027",
+      "link": "https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-community-development-grants-2027",
+      "summary": "Neon Marketplace | Burwood Community Development Grants 2027 Opportunity Burwood Community Development Grants 2027 Supporting projects that respond to community needs and deliver social, cultural and recreational benefits to Burwood residents. Opportunity closes 22 Mar 2027 Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Burwood Council date Applications close 22 March 2027, 11.59pm Details Community Development grants support local projects that address identified or emerging community needs and build an inclusive, connected and safe community. Total funding pool: $50,000 Maximum: up to $5,000 per grant This stream supports local not-for-profit community organisations to deliver projects that respond to community needs and deliver social, cultural and recreational benefits to Burwood residents. Council encourages projects that: Strengthen inclusion, connection and participation in the community; Are community-led and collaborative; Are new or expand an existing program or a critical service to respond to an identified or emerging community need or priority. How to get involved Find out more and apply via the website . Explore more opportunities Related Opportunities Burwood Council Posted by Burwood Council Burwood Events and Activation Grants 2027 Supporting public events that bring people into Burwood, day and night. Supporting public events that bring people into Burwood, day and night. Opportunity closes 22 Mar 2027 Burwood Council Posted by Burwood Council Burwood Creative Development Grants 2027 Supporting artists and creatives to develop, create and present new work and cultural experiences. Supporting artists and creatives t",
+      "relevant": true,
+      "english": true,
+      "category": "Grant",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-03-22",
+      "amount": "$50,000",
+      "entry_fee": "",
+      "description": "Burwood Community Development Grants 2027 Opportunity Burwood Community Development Grants 2027 Supporting projects that respond to community needs and deliver social, cultural and",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-05",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "2d55c58294c2566e12677d6e0497ae0670895d09",
+      "source": "Neon Marketplace",
+      "title": "Burwood Creative Development Grants 2027",
+      "link": "https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-creative-development-grants-2027",
+      "summary": "Neon Marketplace | Burwood Creative Development Grants 2027 Opportunity Burwood Creative Development Grants 2027 Supporting artists and creatives to develop, create and present new work and cultural experiences. Opportunity closes 22 Mar 2027 Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Burwood Council date Applications close 22 March 2027, 11.59pm Details Creative Development grants supports artists and creatives to develop, create and present new work and cultural experiences. Total funding pool: $20,000 Maximum: up to $5,000 per grant This stream supports artists, creatives and arts organisations to develop and present new work in Burwood. It aligns with the Creative Burwood Strategy 2025-2035 and its vision for Burwood to be ‘Sydney’s Cultural Playground’. The grant encourages applicants to push creative boundaries, foster meaningful connections, engage new audiences and promote participation in the arts. How to get involved Find out more and apply via the website . Explore more opportunities Related Opportunities Burwood Council Posted by Burwood Council Burwood Events and Activation Grants 2027 Supporting public events that bring people into Burwood, day and night. Supporting public events that bring people into Burwood, day and night. Opportunity closes 22 Mar 2027 Burwood Council Posted by Burwood Council Burwood Community Development Grants 2027 Supporting projects that respond to community needs and deliver social, cultural and recreational benefits to Burwood residents. Supporting projects that respond to community needs and deliver social, cultural and recreational benefits to Burwood residents. Opportunity closes 22 M",
+      "relevant": true,
+      "english": true,
+      "category": "Grant",
+      "au_eligibility": "eligible",
+      "location_scope": "Australia",
+      "eligibility_note": "",
+      "deadline": "2027-03-22",
+      "amount": "$20,000",
+      "entry_fee": "",
+      "description": "Burwood Creative Development Grants 2027 Opportunity Burwood Creative Development Grants 2027 Supporting artists and creatives to develop, create and present new work and cultural ",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-05",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "9ee1074e512ec5811f7ee02dc83ce19e9452e99c",
+      "source": "Neon Marketplace",
+      "title": "Burwood Events and Activation Grants 2027",
+      "link": "https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-events-and-activation-grants-2027",
+      "summary": "Neon Marketplace | Burwood Events and Activation Grants 2027 Opportunity Burwood Events and Activation Grants 2027 Supporting public events that bring people into Burwood, day and night. Opportunity closes 22 Mar 2027 Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch Connect with Burwood Council Burwood Council Grants team Enquiries only - please DON'T submit your application here Get in touch date Applications close 22 March 2027, 11.59pm Details Events and Activation grants support community-run events in Burwood's public spaces that bring people together, celebrate local culture and communities, and activate public spaces through unique, distinctive or enhanced experiences. Total funding pool: $30,000 Maximum: up to $10,000 per grant This stream helps not-for-profit community and cultural organisations to plan and deliver public events that bring people into Burwood, day and night. This stream aligns with the Creative Burwood Strategy 2025-2035, Multicultural Burwood 2024- 2028 and the Burwood After Dark Strategy 2023-2028, supporting unique experiences and events that connect and celebrate Burwood. Events must: Be open to the public and free or low-cost Be accessible and welcoming to everyone Be held in a publicly accessible space or venue within Burwood Have at least 50% of the total event cost covered by the applicant in cash, for example sponsorship, stall or low-cost ticket income, other grants or the applicant’s own funds. How to get involved Find out more and apply via the website . Explore more opportunities Related Opportunities Burwood Council Posted by Burwood Council Burwood Creative Development Grants 2027 Supporting artists and creatives to develop, create and present new work and cultural experiences. Supporting artists and creatives to develop",
+      "relevant": true,
+      "english": true,
+      "category": "Grant",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-03-22",
+      "amount": "$30,000",
+      "entry_fee": "",
+      "description": "Burwood Events and Activation Grants 2027 Opportunity Burwood Events and Activation Grants 2027 Supporting public events that bring people into Burwood, day and night.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-05",
       "closing_soon_sent": false,
       "status": "active"
     },
@@ -9152,7 +9227,7 @@
       "source": "Artsoz prize registry",
       "title": "Wynne Prize",
       "link": "https://www.artgallery.nsw.gov.au/prizes/wynne/",
-      "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+      "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Wynne Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936 1935 1934 1933 1932 1931 1930 1929 1928 1927 1926 1925 1924 1923 1922 1921 1920 1919 1918 1917 1916 1915 1914 1913 1912 1911 1910 1909 1908 1907 1906 1905 1904 1903 1902 1901 1900 1899 1898 1897",
       "relevant": true,
       "english": true,
       "category": "Prize",
@@ -9162,7 +9237,7 @@
       "deadline": "",
       "amount": "",
       "entry_fee": "",
-      "description": "Client Challenge A required part of this site couldn’t load.",
+      "description": "",
       "curator": "",
       "judge": "",
       "art_forms": [
@@ -9177,7 +9252,7 @@
       "source": "Artsoz prize registry",
       "title": "Sulman Prize",
       "link": "https://www.artgallery.nsw.gov.au/prizes/sulman/",
-      "summary": "Location: NSW, Australia. Medium: Painting. Type: Subject / genre / mural. Tags: painting, mural. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
+      "summary": "Location: NSW, Australia. Medium: Painting. Type: Subject / genre / mural. Tags: painting, mural. Sir John Sulman Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936",
       "relevant": true,
       "english": true,
       "category": "Prize",
@@ -9187,7 +9262,7 @@
       "deadline": "",
       "amount": "",
       "entry_fee": "",
-      "description": "Client Challenge A required part of this site couldn’t load.",
+      "description": "",
       "curator": "",
       "judge": "",
       "art_forms": [
