@@ -19,6 +19,7 @@ from zoneinfo import ZoneInfo
 
 from config import DATA_FILE, ART_FORMS, WILDCARD_FORMS, DROP_IF_NO_ART_FORM
 import dedup as _dedup
+from ics_feed import write_feed
 
 SYDNEY = ZoneInfo("Australia/Sydney")
 
@@ -100,3 +101,5 @@ def build(state):
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2, ensure_ascii=False)
     print(f"  wrote {len(records)} items ({open_count} active) to {DATA_FILE.name}")
+    n = write_feed(records, today)
+    print(f"  wrote {n} deadlines to deadlines.ics")

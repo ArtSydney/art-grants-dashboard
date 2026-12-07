@@ -1,0 +1,56 @@
+/* Open calls page. Shared patterns come from
+   /art-openings-syd/shared/pages.css; this file is only what is particular
+   to open calls: the deadline timeline and the call cards. */
+
+.head-actions{display:flex; gap:10px; flex-wrap:wrap}
+
+/* deadline timeline: columns on wide screens, stacked on phones */
+.timeline{margin-top:14px; display:grid; gap:16px; grid-auto-flow:column; grid-auto-columns:minmax(270px,1fr);
+  overflow-x:auto; padding-bottom:12px; align-items:start; scroll-snap-type:x proximity}
+.timeline::-webkit-scrollbar{height:8px}
+.timeline::-webkit-scrollbar-thumb{background:var(--line-strong); border-radius:8px}
+@media (max-width:760px){ .timeline{grid-auto-flow:row; grid-auto-columns:auto; overflow:visible} }
+.bucket{display:flex; flex-direction:column; gap:10px; scroll-snap-align:start; min-width:0}
+.bucket-head{padding:12px 14px; border-radius:12px; background:var(--surface-2)}
+.bucket-head h2{font-family:var(--font-body); font-size:15px; font-weight:600; letter-spacing:0}
+.bucket-head span{display:block; font-size:12px; color:var(--muted)}
+.bucket.now .bucket-head{background:var(--accent); color:var(--on-accent)}
+.bucket.now .bucket-head span{color:inherit; opacity:.85}
+.bucket.next .bucket-head{background:var(--accent-soft)}
+.bucket-more{min-height:40px; border:1px dashed var(--line-strong); border-radius:12px; background:none; font-size:14px; cursor:pointer}
+
+/* call card, compact (timeline) and full (list) */
+.call{display:flex; flex-direction:column; gap:6px; padding:14px 16px; text-decoration:none; color:inherit}
+a.call:hover{border-color:var(--line-strong)}
+a.call:hover h3{text-decoration:underline}
+.call-when{font-size:12px; font-weight:600; color:var(--muted)}
+.call-when.soon{color:var(--accent)}
+.call h3{font-family:var(--font-body); font-size:15px; font-weight:600; letter-spacing:0; line-height:1.35}
+.call .src{font-size:12px; color:var(--muted)}
+.call .desc{font-size:14px; color:var(--muted); line-height:1.45; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.tags{display:flex; gap:6px; flex-wrap:wrap; margin-top:4px}
+.tag{font-size:12px; font-weight:600; padding:3px 8px; border-radius:6px; background:var(--surface-2)}
+.tag.money{background:var(--accent-soft)}
+.tag.free{background:color-mix(in srgb, var(--theatre) 16%, var(--surface))}
+.tag.unclear{background:none; border:1px dashed var(--line-strong); font-weight:500; color:var(--muted)}
+.call-foot{display:flex; gap:8px; flex-wrap:wrap; margin-top:auto; padding-top:10px}
+
+.grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%,320px),1fr)); gap:14px; margin-top:12px}
+.grid .call{padding:16px 18px}
+.grid .call h3{font-size:17px}
+
+.cal-dot.open{background:var(--accent-soft)}
+.cal-cell.today .cal-day-num{background:var(--accent); color:var(--on-accent); border-radius:999px; width:26px; text-align:center}
+.agenda-head{display:flex; justify-content:space-between; padding:18px 2px 8px; font-weight:600; border-bottom:1px solid var(--line); margin-bottom:10px}
+.agenda-n{color:var(--muted); font-weight:400}
+.cal-agenda .call{margin-bottom:10px}
+#cal-popup-body .call{border:0; box-shadow:none; padding:12px 0; border-top:1px solid var(--line); border-radius:0}
+
+.cal-menu{position:relative}
+.cal-menu summary{list-style:none}
+.cal-menu summary::-webkit-details-marker{display:none}
+.cal-menu-list{position:absolute; left:0; bottom:calc(100% + 6px); z-index:20; min-width:210px; padding:6px;
+  background:var(--surface); border:1px solid var(--line-strong); border-radius:12px; box-shadow:0 12px 32px rgba(0,0,0,.18)}
+.cal-menu-list a,.cal-menu-list button{display:flex; align-items:center; width:100%; min-height:40px; padding:0 10px;
+  border:0; background:none; border-radius:8px; font-size:14px; text-decoration:none; cursor:pointer; text-align:left}
+.cal-menu-list a:hover,.cal-menu-list button:hover{background:var(--surface-2)}

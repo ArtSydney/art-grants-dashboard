@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "grants-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add docs/data.json seen.json
+          git add docs/data.json docs/deadlines.ics seen.json
           git commit -m "Update opportunities $(date -u +%F)" || echo "nothing to commit"
           git push

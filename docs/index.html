@@ -1,145 +1,151 @@
 <!DOCTYPE html>
 <html lang="en-AU">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Open Calls · arts funding for Australian artists</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css?v=11" />
-<script>try{var t=localStorage.getItem('oc-theme')||'bloom';if(t!=='default')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F5F3EE">
+<title>Open calls · ArtSydney</title>
+<meta name="description" content="Grants, prizes, residencies and commissions open to Australian artists, sorted by deadline.">
+<script src="/art-openings-syd/shared/theme.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/art-openings-syd/shared/artsydney.css">
+<link rel="stylesheet" href="/art-openings-syd/shared/pages.css">
+<link rel="stylesheet" href="grants.css">
 </head>
-<body>
+<body data-section="calls">
 
-<nav class="tabbar" role="tablist" id="tabbar">
-  <button class="tab" data-tab="list" role="tab" aria-selected="true"><span class="ti">☰</span>Open calls</button>
-  <button class="tab" data-tab="calendar" role="tab" aria-selected="false"><span class="ti">▦</span>Calendar</button>
-  <a class="tab" href="https://artsydney.github.io/art-openings-syd/" target="_blank" rel="noopener"><span class="ti">◇</span>Exhibitions</a>
-</nav>
-
-<header class="band">
-  <div class="wrap">
-    <div class="band-top">
-      <span class="mark">◷</span>
-      <h1>Open Calls</h1>
-      <button class="icon-btn" id="theme-toggle" aria-label="Switch colour theme">◐</button>
-    </div>
-    <p class="tagline">Grants, prizes, residencies and fellowships worth applying for, sorted by what closes next.</p>
-    <p class="meta" id="meta">Loading the latest run…</p>
+<header class="as-header">
+  <div class="as-wrap as-header-inner">
+    <a class="as-brand" href="/art-openings-syd/week.html">Art<span>Sydney</span></a>
+    <nav class="as-nav" aria-label="ArtSydney sections">
+      <a href="/art-openings-syd/week.html">This week</a>
+      <a href="/art-openings-syd/">Exhibitions</a>
+      <a href="/art-grants-dashboard/" aria-current="page">Open calls</a>
+      <a href="/sydney-theatre/">Theatre</a>
+      <a href="/art-openings-syd/galleries.html">Galleries</a>
+    </nav>
+    <div data-as-theme></div>
   </div>
 </header>
 
-<!-- ══ LIST ══ -->
-<div id="panel-list">
-  <div class="filterbar">
-    <div class="wrap filterbar-inner">
-      <input id="search" type="search" placeholder="Search opportunities" aria-label="Search opportunities" />
-      <button class="filter-btn" id="open-filters">Filters<span class="badge" id="filter-count" hidden>0</span></button>
+<main class="as-wrap page">
+  <div class="page-head">
+    <div>
+      <h1 id="headline">Open calls</h1>
+      <p class="lede" id="meta">Prizes, grants, residencies and commissions, sorted by deadline.</p>
+    </div>
+    <div class="head-actions">
+      <a class="as-btn primary" href="webcal://artsydney.github.io/art-grants-dashboard/deadlines.ics">Subscribe to deadlines</a>
     </div>
   </div>
-  <div class="wrap resultbar">
-    <span id="result-count"></span>
-    <select id="sort" aria-label="Sort opportunities">
-      <option value="deadline">Closing soonest</option>
-      <option value="newest">Recently added</option>
-      <option value="amount">Largest amount</option>
-      <option value="title">A to Z</option>
-    </select>
+
+  <div class="toolbar">
+    <label class="search">
+      <span class="as-visually-hidden">Search open calls</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="search" type="search" placeholder="Search prizes, grants, residencies">
+    </label>
+    <div class="views" role="tablist" aria-label="View">
+      <button class="view-btn" role="tab" data-view="timeline" aria-selected="true">Timeline</button>
+      <button class="view-btn" role="tab" data-view="list" aria-selected="false">List</button>
+      <button class="view-btn" role="tab" data-view="calendar" aria-selected="false">Calendar</button>
+    </div>
+    <label class="sort" id="sort-wrap" hidden>
+      <span class="as-visually-hidden">Sort</span>
+      <select id="sort">
+        <option value="deadline">Closing soonest</option>
+        <option value="newest">Recently added</option>
+        <option value="amount">Largest amount</option>
+        <option value="title">A to Z</option>
+      </select>
+    </label>
+    <button class="as-btn" id="open-filters" type="button">More filters<span class="badge-n" id="filter-count" hidden>0</span></button>
   </div>
-  <main class="wrap">
+
+  <div class="chiprow" role="group" aria-label="Quick filters">
+    <button class="as-chip" type="button" data-quick="eligible" aria-pressed="false">Open to Australian artists</button>
+    <button class="as-chip" type="button" data-quick="free" aria-pressed="false">No entry fee</button>
+    <button class="as-chip" type="button" data-quick="money" aria-pressed="false">Has prize money</button>
+    <button class="as-chip" type="button" data-quick="soon" aria-pressed="false">Closing this week</button>
+    <span class="chip-sep" aria-hidden="true"></span>
+    <div id="category-chips" class="chips"></div>
+  </div>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+
+  <div id="panel-timeline"><div class="timeline" id="timeline"></div></div>
+
+  <div id="panel-list" hidden>
     <div id="grid" class="grid"></div>
     <div id="sentinel" style="height:1px"></div>
-    <div id="empty" class="empty" hidden>
-      <p>No open calls match those filters.</p>
-      <p class="empty-sub">Loosen a filter, or check back after the next run.</p>
-      <div class="btn-line"><button class="btn-ghost" id="empty-clear">Clear all filters</button></div>
-    </div>
-  </main>
-</div>
+  </div>
 
-<!-- ══ CALENDAR ══ -->
-<div id="panel-calendar" hidden>
-  <div class="wrap">
-    <p class="cal-rotate-hint">Rotate your phone for the month grid</p>
+  <div id="panel-calendar" hidden>
     <div class="cal-toolbar" id="cal-toolbar">
-      <button class="cal-nav" id="cal-prev" aria-label="Previous month">&#8249;</button>
-      <h2 class="cal-month-label" id="cal-month-label"></h2>
-      <button class="cal-nav" id="cal-next" aria-label="Next month">&#8250;</button>
-      <button class="cal-export" id="cal-download">Add every deadline to your calendar</button>
+      <button class="as-btn small" id="cal-prev" aria-label="Previous month">&larr;</button>
+      <h2 class="cal-title" id="cal-month-label"></h2>
+      <button class="as-btn small" id="cal-next" aria-label="Next month">&rarr;</button>
     </div>
     <div id="cal-body"></div>
   </div>
-</div>
 
-<button class="to-top" id="to-top" aria-label="Back to top" hidden>↑</button>
+  <div id="empty" class="empty" hidden>
+    <p>No open calls match those filters.</p>
+    <button class="as-btn" id="empty-clear" type="button">Clear all filters</button>
+  </div>
 
-<!-- ══ FILTER SHEET ══ -->
+  <p class="fine">Assembled from public listings, Instagram and arts organisations. Always check eligibility, amounts and deadlines on the original listing before you apply.</p>
+</main>
+
+<footer class="as-footer">
+  <div class="as-wrap"><span id="foot-updated"></span></div>
+</footer>
+
+<button class="to-top as-btn" id="to-top" aria-label="Back to top" hidden>↑</button>
+
 <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
-<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Filters" hidden>
-  <div class="sheet-grip"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
   <div class="sheet-head">
-    <h2>Filters</h2>
-    <button class="icon-btn" id="sheet-close" style="background:var(--card);border-color:var(--hairline);color:var(--ink)" aria-label="Close filters">&#10005;</button>
+    <h2 id="sheet-title">Filters</h2>
+    <button class="as-btn small" id="sheet-close" type="button" aria-label="Close filters">&times;</button>
   </div>
   <div class="sheet-body">
     <div class="fgroup">
-      <h3>Opportunity type</h3>
-      <div class="chips" id="category-chips"></div>
-    </div>
-    <div class="fgroup">
-      <h3>Discipline</h3>
-      <p class="fsublabel">Open-to-all listings always show, whatever you pick here.</p>
+      <h3>Art form</h3>
+      <p class="fsub">Listings open to all art forms always show.</p>
       <div class="chips" id="discipline-chips"></div>
     </div>
     <div class="fgroup">
       <h3>Where it's based</h3>
-      <select class="fselect" id="location">
+      <select class="as-input" id="location">
         <option value="all">Anywhere</option>
         <option value="Australia">Australia only</option>
         <option value="International">International only</option>
       </select>
     </div>
     <div class="fgroup">
-      <h3>Eligibility</h3>
-      <select class="fselect" id="eligibility">
-        <option value="all">Any</option>
-        <option value="eligible">Australians eligible</option>
-        <option value="unclear">Unclear</option>
-      </select>
-    </div>
-    <div class="fgroup">
-      <label class="rowtoggle"><span>Closing within 7 days</span><input type="checkbox" id="closing-soon" /></label>
-      <label class="rowtoggle"><span>Free to enter</span><input type="checkbox" id="free-only" /></label>
-      <label class="rowtoggle"><span>Show closed instead</span><input type="checkbox" id="show-closed" /></label>
-    </div>
-    <div class="fgroup">
-      <h3>Colour</h3>
-      <div class="chips">
-        <button class="chip theme-btn" data-theme="default" aria-pressed="false">Chocolate</button>
-        <button class="chip theme-btn" data-theme="bloom" aria-pressed="true">Bloom</button>
-      </div>
-    </div>
-    <div class="fgroup">
-      <p class="fsublabel" style="margin:0">Assembled from public feeds and pages. Always confirm eligibility, amounts and deadlines on the original listing before you apply.</p>
+      <label class="switch"><span>Hide listings with no deadline</span><input type="checkbox" id="dated-only"></label>
+      <label class="switch"><span>Show closed instead</span><input type="checkbox" id="show-closed"></label>
     </div>
   </div>
   <div class="sheet-foot">
-    <button class="btn-ghost" id="sheet-clear">Clear all</button>
-    <button class="btn-primary" id="sheet-apply">Show results</button>
+    <button class="as-btn" id="sheet-clear" type="button">Clear all</button>
+    <button class="as-btn primary" id="sheet-apply" type="button">Show results</button>
   </div>
 </aside>
 
-<!-- ══ DAY POPUP ══ -->
-<div class="cal-popup-overlay" id="cal-overlay" hidden>
-  <div class="cal-popup" role="dialog" aria-modal="true" aria-labelledby="cal-popup-title">
-    <button class="cal-popup-close" id="cal-popup-close" aria-label="Close">&#10005;</button>
+<div class="popup" id="cal-overlay" hidden>
+  <div class="popup-backdrop" id="popup-backdrop"></div>
+  <div class="popup-content as-card" role="dialog" aria-modal="true" aria-labelledby="cal-popup-title">
+    <button class="as-btn small popup-close" id="cal-popup-close" aria-label="Close">&times;</button>
     <h3 id="cal-popup-title"></h3>
     <div id="cal-popup-body"></div>
   </div>
 </div>
 
-<script src="app.js?v=16"></script>
+<script src="grants.js"></script>
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "18444fb485864c2382080888e3701b44"}'></script>
 </body>
 </html>
