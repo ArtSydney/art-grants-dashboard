@@ -1,0 +1,2225 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ArtSydney//Open calls//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Art open call deadlines
+X-WR-CALDESC:Prize\, grant and residency deadlines for Australian artists\
+ , from ArtSydney
+X-WR-TIMEZONE:Australia/Sydney
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:d49cf368000e049a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Collie Art Prize 2027
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/collie-art-p
+ rize-2027/
+URL:https://bneart.com/collie-art-prize-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Collie Art Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b976ef724daaf8c5@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Volunteer call out for Sydney Gay and Lesbian Mardi Gras
+DESCRIPTION:Commission\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.
+ gov.au/opportunity/nd/volunteer-call-out-for-sydney-gay-and-lesbian-mardi
+ -gras-season-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/volunteer-call-o
+ ut-for-sydney-gay-and-lesbian-mardi-gras-season-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Volunteer call out for Sydney Gay and Lesb
+ ian Mardi Gras
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b17281c55f6295f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Ramsay Art Prize 2027
+DESCRIPTION:Prize\n$100\,000\nBNE Art: Opportunities\nhttps://bneart.com/r
+ amsay-art-prize-2027/
+URL:https://bneart.com/ramsay-art-prize-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Ramsay Art Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b0a3f7a1b6e7601d@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Inner West Pride Centre activations EOI
+DESCRIPTION:Grant\n$5000\nNeon Marketplace\nhttps://www.neonmarketplace.ns
+ w.gov.au/opportunity/nd/inner-west-pride-centre-activations-eoi
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/inner-west-pride
+ -centre-activations-eoi
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Inner West Pride Centre activations EOI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2843623f79cceb18@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: FELTspace 2027 Exhibition Program
+DESCRIPTION:Other\n$1\,000\nBNE Art: Opportunities\nhttps://bneart.com/fel
+ tspace-2027-exhibition-program/
+URL:https://bneart.com/feltspace-2027-exhibition-program/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: FELTspace 2027 Exhibition Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5903030620a700ba@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: 2026-27 Createability Internship
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/2026-27-createability-internship
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/2026-27-createab
+ ility-internship
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 2026-27 Createability Internship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fd84f949927b08cc@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: ARCUS Research : Call for Applications
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/arcus-re
+ search-call-for-applications/
+URL:https://bneart.com/arcus-research-call-for-applications/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ARCUS Research : Call for Applications
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1e1a699da1ec8646@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Artist Applications - Sydney Comedy Festival 27
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/artist-applications-sydney-comedy-festival-27
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/artist-applicati
+ ons-sydney-comedy-festival-27
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Artist Applications - Sydney Comedy Festiv
+ al 27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb956f7de7cc6005@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Aboriginal Public Artwork – Toronto Foreshore Revitali
+ sation
+DESCRIPTION:Commission\n$80\,000\nBNE Art: Opportunities\nhttps://bneart.c
+ om/aboriginal-public-artwork-toronto-foreshore-revitalisation/
+URL:https://bneart.com/aboriginal-public-artwork-toronto-foreshore-revital
+ isation/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Aboriginal Public Artwork – Toronto Fore
+ shore Revitalisation
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:35365fa2271ecda8@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: MBZUAI: Site-specific Artwork Commission 2027
+DESCRIPTION:Commission\nInstagram: art grants\nhttps://www.instagram.com/p
+ /DgnVyV-AEK7/
+URL:https://www.instagram.com/p/DgnVyV-AEK7/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MBZUAI: Site-specific Artwork Commission 2
+ 027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:438f37ad902ffa09@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: Artists and Performers EOI - Bondi Latin Fiesta 2027
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/artists-and-performers-eoi-bondi-latin-fiesta-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/artists-and-perf
+ ormers-eoi-bondi-latin-fiesta-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Artists and Performers EOI - Bondi Latin F
+ iesta 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc0d8c5c31a83f5f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Yosemite Renaissance 42
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/Ddg9
+ tf0nC7m/
+URL:https://www.instagram.com/p/Ddg9tf0nC7m/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Yosemite Renaissance 42
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:06ee3182142eeff2@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: BARDO Curatorial Residency 2027
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/bardo-cu
+ ratorial-residency-2027/
+URL:https://bneart.com/bardo-curatorial-residency-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: BARDO Curatorial Residency 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:410c3b7105691cb4@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Aboriginal and Torres Strait Islander Artists – Pine R
+ ivers Heritage Museum Commission
+DESCRIPTION:Commission\n$350\nBNE Art: Opportunities\nhttps://bneart.com/a
+ boriginal-and-torres-strait-islander-artists-pine-rivers-heritage-museum-
+ commission/
+URL:https://bneart.com/aboriginal-and-torres-strait-islander-artists-pine-
+ rivers-heritage-museum-commission/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Aboriginal and Torres Strait Islander Arti
+ sts – Pine Rivers Heritage Museum Commission
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a68d3a2dcf7c94ed@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: 🔻Link in story\, saved permanently in the “Call” 
+ highlight.
+DESCRIPTION:Residency\nInstagram: art grants\nhttps://www.instagram.com/p/
+ Dgmx5jgCPxQ/
+URL:https://www.instagram.com/p/Dgmx5jgCPxQ/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 🔻Link in story\, saved permanently in t
+ he “Call” highlight.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7b4d26379d3484@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: OLTRÉ NOVA 2027 - Education & Event Partners
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/oltre-nova-2027-education-event-partners
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/oltre-nova-2027-
+ education-event-partners
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: OLTRÉ NOVA 2027 - Education & Event Partn
+ ers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6d7506fdbd9190c6@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Espacio MNWAL: Residency for Palestinian Artists Living 
+ in Palestine
+DESCRIPTION:Residency\nInstagram: art grants\nhttps://www.instagram.com/p/
+ Dgp6lYckbbs/
+URL:https://www.instagram.com/p/Dgp6lYckbbs/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Espacio MNWAL: Residency for Palestinian A
+ rtists Living in Palestine
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1142f82b7c6b2cb7@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Need live music programming for your event?
+DESCRIPTION:Commission\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.
+ gov.au/opportunity/nd/need-live-music-programming-for-your-event-
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/need-live-music-
+ programming-for-your-event-
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Need live music programming for your event
+ ?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:93b910dc920b2143@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Express your interest for performance opportunities
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/express-your-interest-for-performance-opportunities
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/express-your-int
+ erest-for-performance-opportunities
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Express your interest for performance oppo
+ rtunities
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:43fd6b9d5c1baeb3@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Venue hire grants for not-for-profits
+DESCRIPTION:Grant\n$5\,000\nNeon Marketplace\nhttps://www.neonmarketplace.
+ nsw.gov.au/opportunity/nd/waverley-council-venue-hire-grant-program
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/waverley-council
+ -venue-hire-grant-program
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Venue hire grants for not-for-profits
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:18f34fec72d6142c@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Easy Outreach To Creatives Within Your Precinct
+DESCRIPTION:Other\nFree entry\nNeon Marketplace\nhttps://www.neonmarketpla
+ ce.nsw.gov.au/opportunity/nd/easy-outreach-to-creatives-within-your-preci
+ nct
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/easy-outreach-to
+ -creatives-within-your-precinct
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Easy Outreach To Creatives Within Your Pre
+ cinct
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cc000bd5c26e162e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Zwanzigtausend Euro Preisgeld für Malerei und Grafik: W
+ er bewirbt sich bis Silvester?
+DESCRIPTION:Prize\nInstagram: art grants\nhttps://www.instagram.com/p/DdON
+ XCSCAW8/
+URL:https://www.instagram.com/p/DdONXCSCAW8/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Zwanzigtausend Euro Preisgeld für Malerei
+  und Grafik: Wer bewirbt sich bis Silvester?
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a11abcfec2794d5d@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Access Arts Support Grants
+DESCRIPTION:Grant\nInstagram: art grants\nhttps://www.instagram.com/p/Ddos
+ GMrDQEi/
+URL:https://www.instagram.com/p/DdosGMrDQEi/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Access Arts Support Grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef1909559e9785f7@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Exhibition Opportunity at Elmswell Library
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DeL4
+ S5njkAF/
+URL:https://www.instagram.com/p/DeL4S5njkAF/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Exhibition Opportunity at Elmswell Library
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3428378b9c77ab16@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: QIANKUN 2027 | GLOBAL ARTIST OPEN CALL
+DESCRIPTION:Other\nFree entry\nInstagram: art grants\nhttps://www.instagra
+ m.com/p/DeRP9enDmnz/
+URL:https://www.instagram.com/p/DeRP9enDmnz/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: QIANKUN 2027 | GLOBAL ARTIST OPEN CALL
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ffdc091c0952a0ec@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Deadline: Cultivate: La Baldi Residency
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/cultivat
+ e-la-baldi-residency/
+URL:https://bneart.com/cultivate-la-baldi-residency/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Cultivate: La Baldi Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b433c3d67ff6eb0a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Impressions: Contemporary Printmaking - Solomons\, MD
+DESCRIPTION:Other\nArtshow.com Competitions\nhttps://artshow.com/juriedsho
+ ws/Northeast.html#639319045155720877
+URL:https://artshow.com/juriedshows/Northeast.html#639319045155720877
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Impressions: Contemporary Printmaking - So
+ lomons\, MD
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:441d88479f41f13b@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Vida Lahey Memorial Travelling Scholarship 2027
+DESCRIPTION:Scholarship\n$50\,000\nBNE Art: Opportunities\nhttps://bneart.
+ com/vida-lahey-memorial-travelling-scholarship-2027/
+URL:https://bneart.com/vida-lahey-memorial-travelling-scholarship-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Vida Lahey Memorial Travelling Scholarship
+  2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6ab67fee8aa0db2c@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: The winners of the first Oil & Dust Art Prize
+DESCRIPTION:Prize\nInstagram: art grants\nhttps://www.instagram.com/p/Dgpi
+ -WoiDv7/
+URL:https://www.instagram.com/p/Dgpi-WoiDv7/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The winners of the first Oil & Dust Art Pr
+ ize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:34c6c76579f7d4fb@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: TAKEOVER 2027 – Expressions of Interest
+DESCRIPTION:Residency\n$2\,000\nBNE Art: Opportunities\nhttps://bneart.com
+ /takeover-2027-expressions-of-interest/
+URL:https://bneart.com/takeover-2027-expressions-of-interest/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: TAKEOVER 2027 – Expressions of Interest
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:61d47c38468c25df@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Deadline: 19th Annual National Juried Exhibition - Idaho Falls\, I
+ D
+DESCRIPTION:Other\n$1\,625\nArtshow.com Competitions\nhttps://artshow.com/
+ juriedshows/West.html#639305199233996589
+URL:https://artshow.com/juriedshows/West.html#639305199233996589
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 19th Annual National Juried Exhibition - I
+ daho Falls\, ID
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0794bd649d4c2cfa@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: 2027 NAIDOC Grants Program
+DESCRIPTION:Prize\n$10\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/2027-naidoc-grants-program
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/2027-naidoc-gran
+ ts-program
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 2027 NAIDOC Grants Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c93d14aadd09b04@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: OPEN CALL FOR ARTISTS
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DgpG
+ lBTlfsS/
+URL:https://www.instagram.com/p/DgpGlBTlfsS/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: OPEN CALL FOR ARTISTS
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:172274732aa1ed19@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Nillumbik Prize for Contemporary Art 2027
+DESCRIPTION:Prize\n$20\,000\nBNE Art: Opportunities\nhttps://bneart.com/ni
+ llumbik-prize-for-contemporary-art-2027/
+URL:https://bneart.com/nillumbik-prize-for-contemporary-art-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Nillumbik Prize for Contemporary Art 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e1cdfa370f66d140@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Beatrice M. Haggerty Gallery Open Call for Exhibition Pr
+ oposals
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DdrQ
+ 5DJDIaC/
+URL:https://www.instagram.com/p/DdrQ5DJDIaC/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Beatrice M. Haggerty Gallery Open Call for
+  Exhibition Proposals
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a26d779cc8a5da44@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Little Fish Lane Projection Series
+DESCRIPTION:Commission\n$600\nBNE Art: Opportunities\nhttps://bneart.com/l
+ ittle-fish-lane-projection-series/
+URL:https://bneart.com/little-fish-lane-projection-series/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Little Fish Lane Projection Series
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d838e4c780084d95@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Qtopia Sydney Residency Program 2027
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/qtopia-s
+ ydney-residency-program-2027/
+URL:https://bneart.com/qtopia-sydney-residency-program-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Qtopia Sydney Residency Program 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce40bfcdbb90f6e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: 📣 Applications Open - 2027 Southern Finger Lakes (SFL
+ X) Artist Fellowships!⁠
+DESCRIPTION:Fellowship\n$3\,500\nInstagram: art grants\nhttps://www.instag
+ ram.com/p/DgqA8v1jUBO/
+URL:https://www.instagram.com/p/DgqA8v1jUBO/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 📣 Applications Open - 2027 Southern Fin
+ ger Lakes (SFLX) Artist Fellowships!⁠
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9752e13b4d334c65@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Deadline: 13th International Call for Contemporary Photography - P
+ rovidence\, RI
+DESCRIPTION:Other\n$475\nArtshow.com Competitions\nhttps://artshow.com/jur
+ iedshows/Northeast.html#639318975802895318
+URL:https://artshow.com/juriedshows/Northeast.html#639318975802895318
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 13th International Call for Contemporary P
+ hotography - Providence\, RI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d998bb448c5e331@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: The Bald Archy Prize 2027
+DESCRIPTION:Prize\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.com/th
+ e-bald-archy-prize-2027/
+URL:https://bneart.com/the-bald-archy-prize-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Bald Archy Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c71f020419e9d957@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: 39th Annual Culture and Agriculture Exhibition - Stevens
+  Point\, WI
+DESCRIPTION:Other\n$2\,850\nArtshow.com Competitions\nhttps://artshow.com/
+ juriedshows/Midwest.html#639286941302771718
+URL:https://artshow.com/juriedshows/Midwest.html#639286941302771718
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 39th Annual Culture and Agriculture Exhibi
+ tion - Stevens Point\, WI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a0ec45032d21242@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Deadline: Muswellbrook Art Prize 2027
+DESCRIPTION:Prize\n$70\,000\nBNE Art: Opportunities\nhttps://bneart.com/mu
+ swellbrook-art-prize-2027/
+URL:https://bneart.com/muswellbrook-art-prize-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Muswellbrook Art Prize 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f8c72b1ec06d8699@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deadline: Submissions Are Now Open | Works On Paper 2027
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/Dcyu
+ RyejLkp/
+URL:https://www.instagram.com/p/DcyuRyejLkp/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Submissions Are Now Open | Works On Paper 
+ 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e744c8c5fd7d4e2@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Deadline: REPOST thegalleryatgreenandstone SUBMISSIONS ARE NOW OPE
+ N | WORKS ON PAPER 2027
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/reel/D
+ daFxQjzz_Q/
+URL:https://www.instagram.com/reel/DdaFxQjzz_Q/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: REPOST thegalleryatgreenandstone SUBMISSIO
+ NS ARE NOW OPEN | WORKS ON PAPER 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14b029d805c23103@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: NSW Community Bands Program
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/nsw-community-bands-program
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/nsw-community-ba
+ nds-program
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: NSW Community Bands Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89c56c55ef64ad61@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Performers wanted for Motherland African Festival
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/performers-wanted-for-motherland-african-festival
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/performers-wante
+ d-for-motherland-african-festival
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Performers wanted for Motherland African F
+ estival
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:164f8c9c2be70200@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Deadline: Rutherglen Tastes of Art Prize
+DESCRIPTION:Prize\n$6\,700\nGoogle: Australian art prizes\nhttps://artsrut
+ herglen.com.au/tastesofartprize/
+URL:https://artsrutherglen.com.au/tastesofartprize/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Rutherglen Tastes of Art Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1ac428b24da8a1e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Deadline: Ravenswood Australian Women's Art Prize 2027
+DESCRIPTION:Prize\n$58\,000\nBNE Art: Opportunities\nhttps://bneart.com/ra
+ venswood-australian-womens-art-prize-2027/
+URL:https://bneart.com/ravenswood-australian-womens-art-prize-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Ravenswood Australian Women's Art Prize 20
+ 27
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4473d5c43ba8048@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Deadline: Call for Artists: Exhibit at Bayley Arts
+DESCRIPTION:Other\nBNE Art: Opportunities\nhttps://bneart.com/call-for-art
+ ists-exhibit-at-bayley-arts/
+URL:https://bneart.com/call-for-artists-exhibit-at-bayley-arts/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Call for Artists: Exhibit at Bayley Arts
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5058f7b84c1d2131@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: New open call dedicated to Flowers and Related Theme\, i
+ nterpreted in the broadest and most original
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DeHY
+ DVBgEbn/
+URL:https://www.instagram.com/p/DeHYDVBgEbn/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: New open call dedicated to Flowers and Rel
+ ated Theme\, interpreted in the broadest and most original
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6df7d7b15ac5eac3@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Deadline: OPEN CALL · SOMMARSALONG 2027 🇸🇪
+DESCRIPTION:Commission\nInstagram: art grants\nhttps://www.kulturgatan.se/
+ sommarsalong2027
+URL:https://www.kulturgatan.se/sommarsalong2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: OPEN CALL · SOMMARSALONG 2027 🇸🇪
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8325e105483184ed@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Deadline: World Illustration Awards 2027
+DESCRIPTION:Commission\nBNE Art: Opportunities\nhttps://bneart.com/world-i
+ llustration-awards-2027/
+URL:https://bneart.com/world-illustration-awards-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: World Illustration Awards 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f486bc2c233c367b@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Deadline: Callinan Chambers Art Competition 2027
+DESCRIPTION:Prize\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.com/ca
+ llinan-chambers-art-competition-2027/
+URL:https://bneart.com/callinan-chambers-art-competition-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Callinan Chambers Art Competition 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ca8f84ded11fcd05@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Deadline: Telstra NATSIAA
+DESCRIPTION:Prize\n$190\,000\nFree entry\nArtsoz prize registry\nhttps://w
+ ww.magnt.net.au/natsiaa
+URL:https://www.magnt.net.au/natsiaa
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Telstra NATSIAA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:59ff5244cc243962@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Deadline: The Jury Art Prize 2027 - OPEN EOIs
+DESCRIPTION:Prize\n$40\,000\nGoogle: Australian art prizes\nhttps://www.co
+ urthousegallery.com.au/event-details/the-jury-art-prize-2027-open-eois-1
+URL:https://www.courthousegallery.com.au/event-details/the-jury-art-prize-
+ 2027-open-eois-1
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Jury Art Prize 2027 - OPEN EOIs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e95b8d639985329@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Deadline: The Landscape Awards - The Landscape Awards
+DESCRIPTION:Prize\n$20\,000\nGoogle: Australian art prizes\nhttps://www.th
+ elandscapeawards.com.au/
+URL:https://www.thelandscapeawards.com.au/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Landscape Awards - The Landscape Award
+ s
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d62fe38c2905fe17@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Production Placement EOIs now open
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/production-placement-eois-now-open
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/production-place
+ ment-eois-now-open
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Production Placement EOIs now open
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2333e0926c7f35@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Deadline: Aion Digital Art Prize
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/aion-digital
+ -art-prize/
+URL:https://bneart.com/aion-digital-art-prize/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Aion Digital Art Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba6c188bc1147a76@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Deadline: Wangaratta Contemporary Textile Award 2027
+DESCRIPTION:Prize\n$40\,000\nBNE Art: Opportunities\nhttps://bneart.com/wa
+ ngaratta-contemporary-textile-award-2027/
+URL:https://bneart.com/wangaratta-contemporary-textile-award-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Wangaratta Contemporary Textile Award 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b5115a961c4e463@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Deadline: Eagles Nest Fine Art Gallery: EOI
+DESCRIPTION:Commission\nBNE Art: Opportunities\nhttps://bneart.com/eagles-
+ nest-fine-art-gallery-eoi/
+URL:https://bneart.com/eagles-nest-fine-art-gallery-eoi/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Eagles Nest Fine Art Gallery: EOI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8df40977b496689e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Food Stalls and Food Trucks EOI - Lanterns and Light 202
+ 7
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/food-stalls-and-food-trucks-eoi-lanterns-and-light-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/food-stalls-and-
+ food-trucks-eoi-lanterns-and-light-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Food Stalls and Food Trucks EOI - Lanterns
+  and Light 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94cbd387743da8d3@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Performers wanted for Lanterns and Light
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/performers-wanted-for-lanterns-and-light
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/performers-wante
+ d-for-lanterns-and-light
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Performers wanted for Lanterns and Light
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ba0a8322b4d7d0a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Deadline: Unearthed Art Prize
+DESCRIPTION:Prize\n$1\,000\nFree entry\nGoogle: Australian art prizes\nhtt
+ ps://www.google.com/goto?url=CAESbQHEIkXXu-fhxSZrvdrHntbai8PgLirH3v8QXz5W
+ AEcwdsXoli8Hc44jUD-2lrDX5sJrUOKbOHYgZ0PQQKkusabZ1EseLBvg2BN70SGXTwghXUlHN
+ 1CoJiwOo2TUCl7CGTm9MDF8U66JhIDy74Q&gsessionid=y-WTfge78CM1u5yye_0jD_vaF4U
+ 5Ge8VPGXAl2fkuTLSRTmX8ecGgw
+URL:https://www.google.com/goto?url=CAESbQHEIkXXu-fhxSZrvdrHntbai8PgLirH3v
+ 8QXz5WAEcwdsXoli8Hc44jUD-2lrDX5sJrUOKbOHYgZ0PQQKkusabZ1EseLBvg2BN70SGXTwg
+ hXUlHN1CoJiwOo2TUCl7CGTm9MDF8U66JhIDy74Q&gsessionid=y-WTfge78CM1u5yye_0jD
+ _vaF4U5Ge8VPGXAl2fkuTLSRTmX8ecGgw
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Unearthed Art Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a07e6c936311764c@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Deadline: Burwood Community Development Grants 2027
+DESCRIPTION:Grant\n$50\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/burwood-community-development-grants-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-communit
+ y-development-grants-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Burwood Community Development Grants 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3e9efa14426c9937@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Deadline: Burwood Creative Development Grants 2027
+DESCRIPTION:Grant\n$20\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/burwood-creative-development-grants-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-creative
+ -development-grants-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Burwood Creative Development Grants 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2a215e552b8b7a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Deadline: Burwood Events and Activation Grants 2027
+DESCRIPTION:Grant\n$30\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/burwood-events-and-activation-grants-2027
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/burwood-events-a
+ nd-activation-grants-2027
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Burwood Events and Activation Grants 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b086d17ecd8dac29@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Deadline: Vivid Sydney Local Business Program
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/vivid-local-business-program
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/vivid-local-busi
+ ness-program
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Vivid Sydney Local Business Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37deea810814ae91@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Deadline: Promote your events for free on What's On
+DESCRIPTION:Commission\nfree\nFree entry\nNeon Marketplace\nhttps://www.ne
+ onmarketplace.nsw.gov.au/opportunity/nd/promote-your-events-for-free-on-w
+ hat-s-on
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/promote-your-eve
+ nts-for-free-on-what-s-on
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Promote your events for free on What's On
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:80abc6fea2b7dbc0@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Deadline: Wistikles | The Alberta Foundation for the Arts is invit
+ ing eligible professional Alberta artists to
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/Ddbm
+ gSfCRTW/
+URL:https://www.instagram.com/p/DdbmgSfCRTW/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Wistikles | The Alberta Foundation for the
+  Arts is inviting eligible professional Alberta artists to
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a6485d4e3cec82a1@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Deadline: Gasworks Arts Park: 2026 Exhibition Program
+DESCRIPTION:Commission\n$275\nBNE Art: Opportunities\nhttps://bneart.com/g
+ asworks-arts-park-2026-exhibition-program/
+URL:https://bneart.com/gasworks-arts-park-2026-exhibition-program/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Gasworks Arts Park: 2026 Exhibition Progra
+ m
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf5d13c7f013b1c5@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Deadline: The Emerging Curator Program
+DESCRIPTION:Other\n$2\,000\nBNE Art: Opportunities\nhttps://bneart.com/the
+ -emerging-curator-program/
+URL:https://bneart.com/the-emerging-curator-program/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Emerging Curator Program
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a227866e167cc33@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Deadline: Fleurieu Biennale Art Prize 2026
+DESCRIPTION:Prize\n$30\,000\nBNE Art: Opportunities\nhttps://bneart.com/fl
+ eurieu-biennale-art-prize-2026/
+URL:https://bneart.com/fleurieu-biennale-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Fleurieu Biennale Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb995adda9a6205@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Deadline: Sculpture by the Sea Bondi 2026: Call for Entries
+DESCRIPTION:Prize\n$70\,000\nBNE Art: Opportunities\nhttps://bneart.com/sc
+ ulpture-by-the-sea-bondi-2026-call-for-entries/
+URL:https://bneart.com/sculpture-by-the-sea-bondi-2026-call-for-entries/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Sculpture by the Sea Bondi 2026: Call for 
+ Entries
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4add1820392217c3@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Deadline: Something new is taking shape at Verderame. 🌿
+DESCRIPTION:Residency\nInstagram: art grants\nhttps://www.instagram.com/p/
+ DdWLP1-jWtw/
+URL:https://www.instagram.com/p/DdWLP1-jWtw/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Something new is taking shape at Verderame
+ . 🌿
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:521d6f98ce59ce68@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Deadline: Five Sisters Funded Artist Residency
+DESCRIPTION:Residency\n$500\nBNE Art: Opportunities\nhttps://bneart.com/fi
+ ve-sisters-funded-artist-residency/
+URL:https://bneart.com/five-sisters-funded-artist-residency/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Five Sisters Funded Artist Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:29e9a19809928f7f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Deadline: Burrinja Climate Change Biennale #4: Acquisitive Award E
+ xhibition
+DESCRIPTION:Prize\n$3\,000\nBNE Art: Opportunities\nhttps://bneart.com/bur
+ rinja-climate-change-biennale-4-acquisitive-award-exhibition/
+URL:https://bneart.com/burrinja-climate-change-biennale-4-acquisitive-awar
+ d-exhibition/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Burrinja Climate Change Biennale #4: Acqui
+ sitive Award Exhibition
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c005c3d219404844@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:Deadline: UNLEASHED+: Emerging Craft & Design Call Out
+DESCRIPTION:Residency\nartist fee (NAVA standard)\nBNE Art: Opportunities\
+ nhttps://bneart.com/unleashed-emerging-craft-design-call-out/
+URL:https://bneart.com/unleashed-emerging-craft-design-call-out/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: UNLEASHED+: Emerging Craft & Design Call O
+ ut
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:340aab4fd165f915@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:Deadline: COAL Art and Environment Prize 2026
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/coal-art
+ -and-environment-prize-2026/
+URL:https://bneart.com/coal-art-and-environment-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: COAL Art and Environment Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fec8eddc9fd5f883@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Deadline: Sound NSW Touring and Travel Fund - International Tourin
+ g
+DESCRIPTION:Grant\n$30\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/sound-nsw-touring-and-travel-fund-internationa
+ l-touring
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/sound-nsw-tourin
+ g-and-travel-fund-international-touring
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Sound NSW Touring and Travel Fund - Intern
+ ational Touring
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:02c9b1175021ef38@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Deadline: International Mute Photo Festival: 2027 Call for Photogr
+ aphy (Greece)
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DdGW
+ 1R2iYy_/
+URL:https://www.instagram.com/p/DdGW1R2iYy_/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: International Mute Photo Festival: 2027 Ca
+ ll for Photography (Greece)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e60edc2cccaeb41@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Deadline: The Doyles Art Award 2026
+DESCRIPTION:Prize\n$33\,000\nBNE Art: Opportunities\nhttps://bneart.com/th
+ e-doyles-art-award-2026/
+URL:https://bneart.com/the-doyles-art-award-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: The Doyles Art Award 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa755b4abe040452@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:Deadline: Nancy Fairfax Artist in Residence Studio
+DESCRIPTION:Residency\n$400\nBNE Art: Opportunities\nhttps://bneart.com/na
+ ncy-fairfax-artist-in-residence-studio/
+URL:https://bneart.com/nancy-fairfax-artist-in-residence-studio/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Nancy Fairfax Artist in Residence Studio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f43ed2ad685d4969@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:Deadline: YICCA: International Contest of Contemporary Art 2026
+DESCRIPTION:Prize\n€3\,000\nBNE Art: Opportunities\nhttps://bneart.com/y
+ icca-international-contest-of-contemporary-art-2026/
+URL:https://bneart.com/yicca-international-contest-of-contemporary-art-202
+ 6/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: YICCA: International Contest of Contempora
+ ry Art 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0e263318d0ed908@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: Prisma Art Prize 2026
+DESCRIPTION:Prize\n€2000\nBNE Art: Opportunities\nhttps://bneart.com/pri
+ sma-art-prize-2026/
+URL:https://bneart.com/prisma-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Prisma Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:95f5d838c91e1e8b@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: Waverley Art Prize 2026
+DESCRIPTION:Prize\n$15\,000\nBNE Art: Opportunities\nhttps://bneart.com/wa
+ verley-art-prize-2026/
+URL:https://bneart.com/waverley-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Waverley Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1fc0ef63ef89a8a2@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: Fifty Squared Art Prize 2026
+DESCRIPTION:Prize\n$15\,000\nBNE Art: Opportunities\nhttps://bneart.com/fi
+ fty-squared-art-prize-2026/
+URL:https://bneart.com/fifty-squared-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Fifty Squared Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8fc9215b635779c@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: WHIM: Open Group Exhibition Callout
+DESCRIPTION:Commission\n$25\nBNE Art: Opportunities\nhttps://bneart.com/wh
+ im-open-group-exhibition-callout/
+URL:https://bneart.com/whim-open-group-exhibition-callout/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: WHIM: Open Group Exhibition Callout
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0987dfe9b179533e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Deadline: Sunshine Coast National Art Prize 2026
+DESCRIPTION:Prize\n$25\,000\nBNE Art: Opportunities\nhttps://bneart.com/su
+ nshine-coast-national-art-prize-2026/
+URL:https://bneart.com/sunshine-coast-national-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Sunshine Coast National Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7294708df659ef@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: MON-ART Heritage Site Residencies 2026
+DESCRIPTION:Residency\n€1\,000\nBNE Art: Opportunities\nhttps://bneart.c
+ om/mon-art-heritage-site-residencies-2026/
+URL:https://bneart.com/mon-art-heritage-site-residencies-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MON-ART Heritage Site Residencies 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2c0d63916f454af8@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Narva Art Residency 2026 (Estonia)
+DESCRIPTION:Residency\n€3\,000\nBNE Art: Opportunities\nhttps://bneart.c
+ om/narva-art-residency-2026-estonia/
+URL:https://bneart.com/narva-art-residency-2026-estonia/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Narva Art Residency 2026 (Estonia)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cd01e3749fe6f0c7@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Deadline: Georgia Summer Residency
+DESCRIPTION:Residency\nfully funded\nFree entry\nBNE Art: Opportunities\nh
+ ttps://bneart.com/georgia-summer-residency/
+URL:https://bneart.com/georgia-summer-residency/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Georgia Summer Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:26da271c156d9697@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Deadline: Swan Hill Print & Drawing Acquisitive Awards
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/swan-hill-pr
+ int-drawing-acquisitive-awards/
+URL:https://bneart.com/swan-hill-print-drawing-acquisitive-awards/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Swan Hill Print & Drawing Acquisitive Awar
+ ds
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aba7c7bfc77ce0ab@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:Deadline: Northern Beaches Environmental Art & Design Prize 2026
+DESCRIPTION:Prize\n$46\,000\nBNE Art: Opportunities\nhttps://bneart.com/no
+ rthern-beaches-environmental-art-design-prize-2026/
+URL:https://bneart.com/northern-beaches-environmental-art-design-prize-202
+ 6/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Northern Beaches Environmental Art & Desig
+ n Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f899174584695e41@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Deadline: Hill Painting Prize
+DESCRIPTION:Prize\n$12\,000\nBNE Art: Opportunities\nhttps://bneart.com/hi
+ ll-painting-prize/
+URL:https://bneart.com/hill-painting-prize/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Hill Painting Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:51a53a41b24b196a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Deadline: Narra Bukulla Artist in Residence 2026: Call Out
+DESCRIPTION:Residency\n$2\,500\nBNE Art: Opportunities\nhttps://bneart.com
+ /narra-bukulla-artist-in-residence-2026-call-out/
+URL:https://bneart.com/narra-bukulla-artist-in-residence-2026-call-out/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Narra Bukulla Artist in Residence 2026: Ca
+ ll Out
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75a9ce6588f56eb3@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+SUMMARY:Deadline: Rhoda Roberts Trailblazer Award
+DESCRIPTION:Prize\n$80\,000\nCreative Australia\nhttps://creative.gov.au/i
+ nvestments-opportunities/rhoda-roberts-trailblazer-award
+URL:https://creative.gov.au/investments-opportunities/rhoda-roberts-trailb
+ lazer-award
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Rhoda Roberts Trailblazer Award
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c02b5468307c2abb@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: Flip Through Art Fair
+DESCRIPTION:Commission\n$1\,000\nFree entry\nBNE Art: Opportunities\nhttps
+ ://bneart.com/flip-through-art-fair/
+URL:https://bneart.com/flip-through-art-fair/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Flip Through Art Fair
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19a090fc5000d3c5@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Deadline: CEWE Photo Award 2027
+DESCRIPTION:Prize\nInstagram: art grants\nhttps://www.instagram.com/p/Dcsm
+ 4WGoA5Z/
+URL:https://www.instagram.com/p/Dcsm4WGoA5Z/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: CEWE Photo Award 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:72f6ea8fc3561e98@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Deadline: Deakin University Contemporary Small Sculpture Award
+DESCRIPTION:Prize\n$15\,000\nBNE Art: Opportunities\nhttps://bneart.com/de
+ akin-university-contemporary-small-sculpture-award-4/
+URL:https://bneart.com/deakin-university-contemporary-small-sculpture-awar
+ d-4/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Deakin University Contemporary Small Sculp
+ ture Award
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1092c1b235c39953@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Deadline: Artists Exchange: Making Work
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/artists-exch
+ ange-making-work/
+URL:https://bneart.com/artists-exchange-making-work/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Artists Exchange: Making Work
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c67136a89c150555@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Deadline: Forgotten Artists: Homage to the Past
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DdWq
+ h-5lGs9/
+URL:https://www.instagram.com/p/DdWqh-5lGs9/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Forgotten Artists: Homage to the Past
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:651d9ed86fab0d71@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:Deadline: Khoj International Residency
+DESCRIPTION:Residency\ntravel to and from Delhi\, a pe\nBNE Art: Opportuni
+ ties\nhttps://bneart.com/khoj-international-residency-2/
+URL:https://bneart.com/khoj-international-residency-2/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Khoj International Residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8b05d92d3732702d@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:Deadline: Pro Hart Outback Art Prize 2026
+DESCRIPTION:Prize\n$20\,000\nBNE Art: Opportunities\nhttps://bneart.com/pr
+ o-hart-outback-art-prize-2026/
+URL:https://bneart.com/pro-hart-outback-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Pro Hart Outback Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d883164c056768dd@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:Deadline: Mullins Conceptual Photography Prize 2026
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/mullins-conc
+ eptual-photography-prize-2026/
+URL:https://bneart.com/mullins-conceptual-photography-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Mullins Conceptual Photography Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:78ba8df79a4501e0@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Deadline: Bowness Photography Prize 2026
+DESCRIPTION:Prize\n$70\,000\nBNE Art: Opportunities\nhttps://bneart.com/bo
+ wness-photography-prize-2026/
+URL:https://bneart.com/bowness-photography-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Bowness Photography Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:29d6e3f118edfabe@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Deadline: Australian Photography Awards
+DESCRIPTION:Prize\n$17\,000\nGoogle: Australian art prizes\nhttps://submit
+ .australianphotographyawards.com.au/
+URL:https://submit.australianphotographyawards.com.au/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Australian Photography Awards
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8aaf39149705d200@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270617
+SUMMARY:Deadline: Australian Parliament House Artist-in-Residence
+DESCRIPTION:Residency\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.co
+ m/australian-parliament-house-artist-in-residence/
+URL:https://bneart.com/australian-parliament-house-artist-in-residence/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Australian Parliament House Artist-in-Resi
+ dence
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41fc9d196c5003c5@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Deadline: SPRING 2026: Innovate Grant
+DESCRIPTION:Grant\n$1\,800\nBNE Art: Opportunities\nhttps://bneart.com/spr
+ ing-2026-innovate-grant/
+URL:https://bneart.com/spring-2026-innovate-grant/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: SPRING 2026: Innovate Grant
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b7669caf3390804@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Deadline: ERA Foundation is proud to support this fully funded res
+ idency at Gasworks (gasworkslondon) develope
+DESCRIPTION:Residency\nInstagram: art grants\nhttps://www.instagram.com/p/
+ DeHYW0UgaBt/
+URL:https://www.instagram.com/p/DeHYW0UgaBt/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: ERA Foundation is proud to support this fu
+ lly funded residency at Gasworks (gasworkslondon) develope
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f01cd3f5c9a361af@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Deadline: R & M McGivern Prize for Painting
+DESCRIPTION:Prize\n$25\,000\nBNE Art: Opportunities\nhttps://bneart.com/r-
+ m-mcgivern-prize-for-painting/
+URL:https://bneart.com/r-m-mcgivern-prize-for-painting/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: R & M McGivern Prize for Painting
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bfd3ab8be5e97479@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Deadline: Sound NSW Domestic Travel and International Professional
+  Development grants
+DESCRIPTION:Grant\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/sound-nsw-touring-and-travel-fund-domestic-travel-and-in
+ ternational-professional-development
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/sound-nsw-tourin
+ g-and-travel-fund-domestic-travel-and-international-professional-developm
+ ent
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Sound NSW Domestic Travel and Internationa
+ l Professional Development grants
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1088c74a2079c97a@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:Deadline: Lethbridge Small-Scale Art Award 2026
+DESCRIPTION:Prize\n$20\,000\nBNE Art: Opportunities\nhttps://bneart.com/le
+ thbridge-small-scale-art-award-2026/
+URL:https://bneart.com/lethbridge-small-scale-art-award-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Lethbridge Small-Scale Art Award 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:181e55083f5862ed@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:Deadline: Call Out: 2027–2028 Exhibition Proposals – Blak Dot 
+ Gallery
+DESCRIPTION:Other\nBNE Art: Opportunities\nhttps://bneart.com/call-out-202
+ 7-2028-exhibition-proposals-blak-dot-gallery/
+URL:https://bneart.com/call-out-2027-2028-exhibition-proposals-blak-dot-ga
+ llery/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Call Out: 2027–2028 Exhibition Proposals
+  – Blak Dot Gallery
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:046ebf9285c8fb77@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Du Rietz Art Awards 2026
+DESCRIPTION:Prize\n$15\,000\nBNE Art: Opportunities\nhttps://bneart.com/du
+ -rietz-art-awards-2026/
+URL:https://bneart.com/du-rietz-art-awards-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Du Rietz Art Awards 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d603fc1f1084395@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Arte Laguna Prize: 21st Edition Open Call
+DESCRIPTION:Prize\n€10\,000\nBNE Art: Opportunities\nhttps://bneart.com/
+ arte-laguna-prize-21st-edition-open-call/
+URL:https://bneart.com/arte-laguna-prize-21st-edition-open-call/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Arte Laguna Prize: 21st Edition Open Call
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a3030d13ce56f4b@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Development Program for Writers and Producers
+DESCRIPTION:Grant\n$50\,000\nNeon Marketplace\nhttps://www.neonmarketplace
+ .nsw.gov.au/opportunity/nd/development-program-for-writers-and-producers-
+ 2026-27
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/development-prog
+ ram-for-writers-and-producers-2026-27
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Development Program for Writers and Produc
+ ers
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2750622fcc31dfd4@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Screen and Digital Games Travel Fund
+DESCRIPTION:Grant\n$0\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.g
+ ov.au/opportunity/nd/screen-and-digital-games-travel-fund
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/screen-and-digit
+ al-games-travel-fund
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Screen and Digital Games Travel Fund
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f5a04f44706915c@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Get your gig listed on SydneyMusic.net
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/get-your-gig-listed-on-sydneymusic-net
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/get-your-gig-lis
+ ted-on-sydneymusic-net
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Get your gig listed on SydneyMusic.net
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9e3b3f1a69dfa94@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: EOI for future Inner West Council events
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/eoi-for-future-inner-west-council-events
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/eoi-for-future-i
+ nner-west-council-events
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: EOI for future Inner West Council events
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fce4d37654517c35@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Championing NSW Music Database
+DESCRIPTION:Commission\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.
+ gov.au/opportunity/nd/championing-nsw-music-database
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/championing-nsw-
+ music-database
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Championing NSW Music Database
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84f524817c9817f6@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Deadline: Perform\, trade\, sponsor or supply at Burwood Council e
+ vents
+DESCRIPTION:Other\nNeon Marketplace\nhttps://www.neonmarketplace.nsw.gov.a
+ u/opportunity/nd/perform-trade-sponsor-or-supply-at-burwood-council-event
+ s
+URL:https://www.neonmarketplace.nsw.gov.au/opportunity/nd/perform-trade-sp
+ onsor-or-supply-at-burwood-council-events
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Perform\, trade\, sponsor or supply at Bur
+ wood Council events
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:334681f3c4eeaa07@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:Deadline: 9x5 Landscape Art Prize 2026
+DESCRIPTION:Prize\nBNE Art: Opportunities\nhttps://bneart.com/9x5-landscap
+ e-art-prize-2026/
+URL:https://bneart.com/9x5-landscape-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 9x5 Landscape Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f89b385b1493c8e2@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Deadline: 2026 Banyule Award for Works on Paper
+DESCRIPTION:Prize\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.com/20
+ 26-banyule-award-for-works-on-paper/
+URL:https://bneart.com/2026-banyule-award-for-works-on-paper/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: 2026 Banyule Award for Works on Paper
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9c349c24a5b5c1f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Deadline: John Leslie Art Prize 2026
+DESCRIPTION:Prize\n$30\,000\nBNE Art: Opportunities\nhttps://bneart.com/jo
+ hn-leslie-art-prize-2026/
+URL:https://bneart.com/john-leslie-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: John Leslie Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fd9ca9282f5b226@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Deadline: E.SUN International Art Prize
+DESCRIPTION:Prize\n$130\,000\nBNE Art: Opportunities\nhttps://bneart.com/e
+ -sun-international-art-prize/
+URL:https://bneart.com/e-sun-international-art-prize/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: E.SUN International Art Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:60daebf445c12862@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:Deadline: Beautiful Bizarre Art Prize 2026
+DESCRIPTION:Prize\n$77\,000\nBNE Art: Opportunities\nhttps://bneart.com/be
+ autiful-bizarre-art-prize-2026/
+URL:https://bneart.com/beautiful-bizarre-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Beautiful Bizarre Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3be75ed58cd53d42@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270720
+SUMMARY:Deadline: Calleen Art Award 2026
+DESCRIPTION:Prize\n$30\,000\nBNE Art: Opportunities\nhttps://bneart.com/ca
+ lleen-art-award-2026/
+URL:https://bneart.com/calleen-art-award-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Calleen Art Award 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd87d9c09a8fa28@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:Deadline: UniSQ Biennial Art Award 2026
+DESCRIPTION:Prize\n$24\,000\nBNE Art: Opportunities\nhttps://bneart.com/un
+ isq-biennial-art-award-2026/
+URL:https://bneart.com/unisq-biennial-art-award-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: UniSQ Biennial Art Award 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c7cf3d862ca65c1d@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Deadline: Common Ground
+DESCRIPTION:Other\n$1\,500\nBNE Art: Opportunities\nhttps://bneart.com/com
+ mon-ground/
+URL:https://bneart.com/common-ground/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Common Ground
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1bbde0e50328e536@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Deadline: Nomad Art Prize 2026
+DESCRIPTION:Prize\n€1\,000\nBNE Art: Opportunities\nhttps://bneart.com/n
+ omad-art-prize-2026/
+URL:https://bneart.com/nomad-art-prize-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Nomad Art Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:340135edece78f9e@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Deadline: Paddo Sculpture Prize
+DESCRIPTION:Prize\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.com/pa
+ ddo-sculpture-prize/
+URL:https://bneart.com/paddo-sculpture-prize/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Paddo Sculpture Prize
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62ffa3000d06e169@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Deadline: Queer Here 2026
+DESCRIPTION:Other\n$500\nBNE Art: Opportunities\nhttps://bneart.com/queer-
+ here-2026/
+URL:https://bneart.com/queer-here-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Queer Here 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:834cbd03c8652aec@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Deadline: Victorian Pride Centre: 2027 Exhibition Program
+DESCRIPTION:Other\nBNE Art: Opportunities\nhttps://bneart.com/victorian-pr
+ ide-centre-2027-exhibition-program/
+URL:https://bneart.com/victorian-pride-centre-2027-exhibition-program/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Victorian Pride Centre: 2027 Exhibition Pr
+ ogram
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f70f8220dc8bf57f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Deadline: Sheila Foundation: Helen O'Sullivan Artist Fellowship
+DESCRIPTION:Fellowship\n$25\,000\nBNE Art: Opportunities\nhttps://bneart.c
+ om/sheila-foundation-helen-osullivan-artist-fellowship/
+URL:https://bneart.com/sheila-foundation-helen-osullivan-artist-fellowship
+ /
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Sheila Foundation: Helen O'Sullivan Artist
+  Fellowship
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e965faad6da714ea@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Deadline: Dorothy Waxman International Textile Design Prize 2026
+DESCRIPTION:Prize\n$5\,000\nBNE Art: Opportunities\nhttps://bneart.com/dor
+ othy-waxman-international-textile-design-prize-2026/
+URL:https://bneart.com/dorothy-waxman-international-textile-design-prize-2
+ 026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Dorothy Waxman International Textile Desig
+ n Prize 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56a89500029ceeb8@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:Deadline: Find & apply to this open call through Apply for Art: ww
+ w.applyforart.com/residency
+DESCRIPTION:Residency\nInstagram: art grants\nhttps://www.instagram.com/p/
+ DdpNhucANcj/
+URL:https://www.instagram.com/p/DdpNhucANcj/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Find & apply to this open call through App
+ ly for Art: www.applyforart.com/residency
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8b60550ef08acf9@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Deadline: Clunes Ceramic Award 2026
+DESCRIPTION:Prize\n$10\,000\nBNE Art: Opportunities\nhttps://bneart.com/cl
+ unes-ceramic-award-2026/
+URL:https://bneart.com/clunes-ceramic-award-2026/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Clunes Ceramic Award 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e1524550c9367235@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Deadline: MiSHŌ Residency 2027
+DESCRIPTION:Residency\nBNE Art: Opportunities\nhttps://bneart.com/misho-re
+ sidency-2027/
+URL:https://bneart.com/misho-residency-2027/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: MiSHŌ Residency 2027
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4e76e7499832973f@artsydney-calls
+DTSTAMP:20261207T204537Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:Deadline: Pelham Art Center Call For Guest Curators
+DESCRIPTION:Other\nInstagram: art grants\nhttps://www.instagram.com/p/DgpD
+ pu5Eavs/
+URL:https://www.instagram.com/p/DgpDpu5Eavs/
+BEGIN:VALARM
+TRIGGER:-P7D
+ACTION:DISPLAY
+DESCRIPTION:Deadline in 7 days: Pelham Art Center Call For Guest Curators
+END:VALARM
+END:VEVENT
+END:VCALENDAR

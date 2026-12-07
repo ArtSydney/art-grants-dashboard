@@ -66,6 +66,8 @@ def junk_title(title):
     """True for titles that say nothing about the opportunity."""
     plain = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", title or "").lower())
     plain = re.sub(r"20\d\d", "", plain)
+    if re.search(r"\blink in (?:bio|story)\b", title or "", re.I):
+        return True
     return len(plain) < MIN_TITLE_CHARS or plain in GENERIC_TITLES
 
 
