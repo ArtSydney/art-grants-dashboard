@@ -54,6 +54,7 @@
     </div>
     <label class="sort" id="sort-wrap" hidden>
       <span class="as-visually-hidden">Sort</span>
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M3 16l4 4 4-4M17 20V4M13 8l4-4 4 4"/></svg>
       <select id="sort">
         <option value="deadline">Closing soonest</option>
         <option value="newest">Recently added</option>
@@ -61,7 +62,7 @@
         <option value="title">A to Z</option>
       </select>
     </label>
-    <button class="as-btn" id="open-filters" type="button">More filters<span class="badge-n" id="filter-count" hidden>0</span></button>
+    <button class="as-btn" id="open-filters" type="button" aria-label="More filters"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="lbl">More filters</span><span class="badge-n" id="filter-count" hidden>0</span></button>
   </div>
 
   <div class="chiprow" role="group" aria-label="Quick filters">

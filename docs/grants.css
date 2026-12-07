@@ -54,3 +54,13 @@ a.call:hover h3{text-decoration:underline}
 .cal-menu-list a,.cal-menu-list button{display:flex; align-items:center; width:100%; min-height:40px; padding:0 10px;
   border:0; background:none; border-radius:8px; font-size:14px; text-decoration:none; cursor:pointer; text-align:left}
 .cal-menu-list a:hover,.cal-menu-list button:hover{background:var(--surface-2)}
+
+@media (max-width:760px){
+  .head-actions{width:100%}
+  .head-actions .as-btn{min-height:38px; padding:0 14px; font-size:13px}
+  .timeline{margin-top:10px; gap:12px}
+  .bucket{gap:8px}
+  .bucket-head{padding:10px 14px}
+  .call{padding:12px 14px}
+  .grid{gap:10px}
+}
