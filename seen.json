@@ -4720,7 +4720,7 @@
     "source": "Artsoz prize registry",
     "title": "Wynne Prize",
     "link": "https://www.artgallery.nsw.gov.au/prizes/wynne/",
-    "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Wynne Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936 1935 1934 1933 1932 1931 1930 1929 1928 1927 1926 1925 1924 1923 1922 1921 1920 1919 1918 1917 1916 1915 1914 1913 1912 1911 1910 1909 1908 1907 1906 1905 1904 1903 1902 1901 1900 1899 1898 1897",
+    "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
     "relevant": true,
     "english": true,
     "category": "Prize",
@@ -4730,7 +4730,7 @@
     "deadline": "",
     "amount": "",
     "entry_fee": "",
-    "description": "",
+    "description": "Client Challenge A required part of this site couldn’t load.",
     "curator": "",
     "judge": "",
     "art_forms": [
@@ -11965,7 +11965,7 @@
     ],
     "first_seen": "2026-09-04",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "46fed2ea60f9355615d44ea40e90c4c753c9e18c": {
     "id": "46fed2ea60f9355615d44ea40e90c4c753c9e18c",
@@ -15390,7 +15390,7 @@
     ],
     "first_seen": "2026-09-14",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "07d6a75ab211617a0f0bb0f10a9296f081568935": {
     "id": "07d6a75ab211617a0f0bb0f10a9296f081568935",
@@ -29783,7 +29783,7 @@
       "Visual Arts"
     ],
     "first_seen": "2026-11-23",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "9ed38c03fda49c382992d04a86d688ff4dbc32af": {
@@ -30772,6 +30772,31 @@
       "Visual Arts"
     ],
     "first_seen": "2026-12-05",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "8c2aba563a08fad6934607d3eb99d31925bb26b2": {
+    "id": "8c2aba563a08fad6934607d3eb99d31925bb26b2",
+    "source": "Neon Marketplace",
+    "title": "Perform, trade, sponsor or supply at Burwood Council events",
+    "link": "https://www.neonmarketplace.nsw.gov.au/opportunity/nd/perform-trade-sponsor-or-supply-at-burwood-council-events",
+    "summary": "Neon Marketplace | Perform, trade, sponsor or supply at Burwood Council events Opportunity Perform, trade, sponsor or supply at Burwood Council events Register your interest in future opportunities across Burwood's events program. Opportunity closes 30 Jun 2027 Connect with Burwood Council Burwood Council Events team Enquiries only - please DON'T submit your EOI here Get in touch Connect with Burwood Council Burwood Council Events team Enquiries only - please DON'T submit your EOI here Get in touch Connect with Burwood Council Burwood Council Events team Enquiries only - please DON'T submit your EOI here Get in touch Burwood Council Lunar New Year 2025 Details Burwood Council is seeking expressions of interest from businesses, performers, suppliers and sponsors interested in participating in its year-round program of free community events. Who it is for Stallholders and market vendors Performers and entertainers Event suppliers and service providers Sponsors and business partners Key details Burwood Council delivers a range of community events throughout the year and welcomes expressions of interest from individuals and organisations looking to get involved. Opportunities may include trading, performing, supplying services or partnering as a sponsor. Important information Submitting an expression of interest does not guarantee participation. Applications will be reviewed by Council and assessed based on the requirements of individual events. How to get involved Submit an expression of interest here to be considered for future Burwood Council event opportunities. Share Categories Entertainment Food & drink Service provider Grant and sponsorship Festival Published: 06 Dec 2026 You might also like See all Opportunities Gosford Strip Precinct Posted by Gosford Strip Precinct Gosford Block Party EOI Callout for artists, musos, performers, community groups, clubs and schools. Callout for artists, musos, performers, community groups, clubs and schools. Opportunity closes 0",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "2027-06-30",
+    "amount": "",
+    "entry_fee": "",
+    "description": "Perform, trade, sponsor or supply at Burwood Council events Opportunity Perform, trade, sponsor or supply at Burwood Council events Register your interest in future opportunities a",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2026-12-07",
     "closing_soon_sent": false,
     "status": "active"
   },
@@ -31836,6 +31861,7 @@
     "grants|naidoc": "5405c58b58d5e20c1d06e2c46a123f4ca9111992",
     "burwood|community|development|grants": "b156d4fa98d3bb965dfee2d18066ecd5db2e7b86",
     "burwood|creative|development|grants": "2d55c58294c2566e12677d6e0497ae0670895d09",
-    "activation|burwood|events|grants": "9ee1074e512ec5811f7ee02dc83ce19e9452e99c"
+    "activation|burwood|events|grants": "9ee1074e512ec5811f7ee02dc83ce19e9452e99c",
+    "at|burwood|council|events|or|perform|sponsor|supply|trade": "8c2aba563a08fad6934607d3eb99d31925bb26b2"
   }
 }
