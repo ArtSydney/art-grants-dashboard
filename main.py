@@ -28,9 +28,10 @@ from config import CLOSING_SOON_DAYS
 from fetch import fetch_all, load_sources
 from classify import classify
 from state import load_state, save_state
-from notify import send_digest, send_closing_soon, days_left
+from notify import send_digest, send_closing_soon, days_left, send_alert
 from build_data import build
 from prefilter import looks_like_opportunity
+import health
 import dedup as _dedup
 
 
@@ -198,6 +199,9 @@ def run():
     # put dedup index back before saving
     state["__dedup_index__"] = dedup_index
     save_state(state)
+
+    # Say so, loudly, if any source failed this run
+    health.flush(send_alert)
     print("Done.")
 
 

@@ -183,6 +183,35 @@ _MONTH_NUM = {
 }
 
 
+def _pick_deadline(candidates):
+    """From (year, month-name, day) matches, the deadline that applies now.
+
+    Prize pages list last round's dates beside this one's ("Entries closed
+    12 May 2026 ... 2027 entries close 11 May 2027"). Taking the first match
+    called open prizes closed: Glover and Ravenswood were dropped as
+    "Deadline passed" in Dec 2026 while both were taking entries. The first
+    date still wins when it is ahead (as before); when it has passed, take the
+    soonest date that is still ahead; only if every date has passed, return
+    the latest of them.
+    """
+    from datetime import date, datetime
+    from zoneinfo import ZoneInfo
+    today = datetime.now(ZoneInfo("Australia/Sydney")).date()
+    dates = []
+    for y, mo_name, d in candidates:
+        mo = _MONTH_NUM.get(str(mo_name).lower()[:3], "")
+        try:
+            dates.append(date(int(y), int(mo), int(d)))
+        except (TypeError, ValueError):
+            continue
+    if not dates:
+        return ""
+    if dates[0] >= today:
+        return dates[0].isoformat()
+    ahead = [x for x in dates if x >= today]
+    return (min(ahead) if ahead else max(dates)).isoformat()
+
+
 def _extract_deadline(text):
     """Return YYYY-MM-DD or '' from free text.
     Strips Related Posts sections (BNE Art includes other items' deadlines there).
@@ -196,18 +225,14 @@ def _extract_deadline(text):
 
     # closing keyword + day month year: "closes 5 October 2026"
     # also handles "Entries close > 6pm 9th August 2026" (arrow + optional time)
-    m = re.search(
-        rf'(?:clos(?:es?|ing)|deadline|due|submit(?:ted)?\s+by|applications?\s+close|open\s+until|until)'
-        rf'[:\s>]+(?:\d{{1,2}}(?:am|pm|:\d{{2}}(?:am|pm)?)?\s+)?'
-        rf'(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTHS})\s+(202\d)',
-        text, re.IGNORECASE
-    )
-    if m:
-        d = m.group(1).zfill(2)
-        mo = _MONTH_NUM.get(m.group(2).lower()[:3], "")
-        y = m.group(3)
-        if mo:
-            return f"{y}-{mo}-{d}"
+    picked = _pick_deadline(
+        (m.group(3), m.group(2), m.group(1)) for m in re.finditer(
+            rf'(?:clos(?:es?|ing)|deadline|due|submit(?:ted)?\s+by|applications?\s+close|open\s+until|until)'
+            rf'[:\s>]+(?:\d{{1,2}}(?:am|pm|:\d{{2}}(?:am|pm)?)?\s+)?'
+            rf'(\d{{1,2}})(?:st|nd|rd|th)?\s+({_MONTHS})\s+(202\d)',
+            text, re.IGNORECASE))
+    if picked:
+        return picked
 
     # closing keyword + month day year: "until October 5 2026"
     m = re.search(
@@ -233,28 +258,18 @@ def _extract_deadline(text):
             return f"{y}-{mo}-{d}"
 
     # bare "5 October 2026" anywhere (future years only)
-    m = re.search(
-        rf'\b(\d{{1,2}})\s+({_MONTHS})\s+(202[6-9]|203\d)\b',
-        text, re.IGNORECASE
-    )
-    if m:
-        d = m.group(1).zfill(2)
-        mo = _MONTH_NUM.get(m.group(2).lower()[:3], "")
-        y = m.group(3)
-        if mo:
-            return f"{y}-{mo}-{d}"
+    picked = _pick_deadline(
+        (m.group(3), m.group(2), m.group(1)) for m in re.finditer(
+            rf'\b(\d{{1,2}})\s+({_MONTHS})\s+(202[6-9]|203\d)\b', text, re.IGNORECASE))
+    if picked:
+        return picked
 
     # bare "October 5, 2026"
-    m = re.search(
-        rf'\b({_MONTHS})\s+(\d{{1,2}})[,\s]+(202[6-9]|203\d)\b',
-        text, re.IGNORECASE
-    )
-    if m:
-        mo = _MONTH_NUM.get(m.group(1).lower()[:3], "")
-        d = m.group(2).zfill(2)
-        y = m.group(3)
-        if mo:
-            return f"{y}-{mo}-{d}"
+    picked = _pick_deadline(
+        (m.group(3), m.group(1), m.group(2)) for m in re.finditer(
+            rf'\b({_MONTHS})\s+(\d{{1,2}})[,\s]+(202[6-9]|203\d)\b', text, re.IGNORECASE))
+    if picked:
+        return picked
 
     # YYYYMMDD numeric (e.g. BNE Art) — checked after contextual patterns so
     # a keyword-anchored date wins over a bare 8-digit number
