@@ -22,9 +22,11 @@ notifications and digest counts are always based on the canonical deduplicated
 set. The canonical record for each prize is tracked in a separate signature ->
 id index within state under the special key "__dedup_index__".
 """
+import re
+import unicodedata
 from datetime import date
 
-from config import CLOSING_SOON_DAYS
+from config import CLOSING_SOON_DAYS, UNDATED_MAX_AGE_DAYS, MIN_TITLE_CHARS
 from fetch import fetch_all, load_sources
 from classify import classify
 from state import load_state, save_state
@@ -54,6 +56,23 @@ def _assign_status(record):
             and record.get("source") == "Google: Australian art prizes"):
         return "needs_review"
     return "active"
+
+
+GENERIC_TITLES = {"opencall", "opencallart", "callforartists", "callforentries",
+                  "award", "awardart", "artaward", "artprize", "prize"}
+
+
+def junk_title(title):
+    """True for titles that say nothing about the opportunity."""
+    plain = re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", title or "").lower())
+    plain = re.sub(r"20\d\d", "", plain)
+    return len(plain) < MIN_TITLE_CHARS or plain in GENERIC_TITLES
+
+
+def undated_limit(rec):
+    src = (rec.get("source") or "").lower()
+    key = "instagram" if src.startswith("instagram") else "default"
+    return UNDATED_MAX_AGE_DAYS[key]
 
 
 def run():
@@ -157,14 +176,28 @@ def run():
     from datetime import datetime
     from zoneinfo import ZoneInfo
     today = datetime.now(ZoneInfo("Australia/Sydney")).date()
-    swept = 0
+    swept = undated = junk = 0
     for rec in state.values():
         if not isinstance(rec, dict):
             continue
         if rec.get("status") != "active":
             continue
+        if junk_title(rec.get("title")):
+            rec["status"] = "suppressed"
+            rec["suppressed_reason"] = "junk title"
+            junk += 1
+            continue
         dl = rec.get("deadline")
         if not dl:
+            # No deadline: close once it is older than the source allows.
+            try:
+                seen = datetime.strptime(rec.get("first_seen") or "", "%Y-%m-%d").date()
+            except ValueError:
+                continue
+            if (today - seen).days > undated_limit(rec):
+                rec["status"] = "closed"
+                rec["closed_reason"] = "no deadline, listed too long"
+                undated += 1
             continue
         try:
             if datetime.strptime(dl, "%Y-%m-%d").date() < today:
@@ -174,6 +207,10 @@ def run():
             pass
     if swept:
         print(f"  swept {swept} record(s) to closed")
+    if undated:
+        print(f"  closed {undated} undated record(s) listed longer than {UNDATED_MAX_AGE_DAYS}")
+    if junk:
+        print(f"  suppressed {junk} record(s) with a junk title")
 
     print("3. Notifications")
     send_digest(new_records)

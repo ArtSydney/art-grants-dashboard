@@ -11,6 +11,14 @@ SOURCES_FILE = ROOT / "sources.json"  # the source list you grow over time
 
 # Notifications
 CLOSING_SOON_DAYS = 7                  # instant alert fires at this many days out
+
+# An open call with no deadline is closed this many days after it was first
+# seen. Instagram posts go stale fast; listings from curated sites last longer.
+UNDATED_MAX_AGE_DAYS = {"instagram": 45, "default": 180}
+
+# A title needs at least this many letters or digits. Instagram captions
+# sometimes start with ".", "•" or "//OPEN CALL" and produce empty-looking cards.
+MIN_TITLE_CHARS = 6
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL", "").strip()
 
 # Secrets (read from the environment, never hard-coded)

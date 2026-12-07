@@ -13,6 +13,7 @@ state before the new dedup-at-write-time logic was introduced, and for refresh
 sources that can produce multiple versions of the same record in one run.
 """
 import json
+import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -20,6 +21,9 @@ from config import DATA_FILE, ART_FORMS, WILDCARD_FORMS, DROP_IF_NO_ART_FORM
 import dedup as _dedup
 
 SYDNEY = ZoneInfo("Australia/Sydney")
+
+
+_PREFIX_LINES = re.compile(r"^(?:Deadline:[^\n]*\n|Source:\s*Instagram[^\n]*\n)+")
 
 
 def _today():
@@ -72,6 +76,10 @@ def build(state):
     # Safety cap: truncate fields that should never be long so bad data from
     # older runs or scraped junk can't break the frontend card layout.
     for r in records:
+        # Older Instagram records kept the fetch-time prefix lines.
+        for f in ("description", "summary"):
+            if r.get(f):
+                r[f] = _PREFIX_LINES.sub("", r[f]).strip()
         if len(r.get("amount", "")) > 30:
             r["amount"] = r["amount"][:30].rstrip()
         if len(r.get("description", "")) > 300:
