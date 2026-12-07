@@ -11,6 +11,8 @@ import time
 from urllib.parse import urljoin, urlparse
 
 import requests
+
+import health
 import feedparser
 from bs4 import BeautifulSoup
 
@@ -548,6 +550,38 @@ def fetch_bneart(source, max_pages=4):
 
 
 
+def _serper_link(r):
+    """The result's real URL, plus fallbacks, from one Serper organic result.
+
+    Since late 2026 Serper returns many links as opaque
+    https://www.google.com/goto?url=... redirects. Following one lands on
+    Google's "verifying your request" page, which the classifier then read
+    as the prize: real prizes (Glover, Ravenswood, Tom Malone) were dropped
+    as "No visual art form detected" and stored with a link nobody can use.
+    displayedLink still carries the site and its breadcrumb path
+    ("https://www.awm.gov.au › how-to-enter"), so rebuild from that, and fall
+    back to the site root if the rebuilt path does not load.
+    """
+    link = (r.get("link") or "").strip()
+    host = urlparse(link).netloc
+    if not ("google." in host and urlparse(link).path in ("/goto", "/url")):
+        return link, []
+    shown = (r.get("displayedLink") or "").strip()
+    if not shown.startswith("http"):
+        return "", []
+    parts = [p.strip() for p in shown.split("›")]
+    root = parts[0].rstrip("/")
+    segs = []
+    for part in parts[1:]:
+        if "..." in part or "…" in part:
+            break                      # truncated breadcrumb: stop before it
+        segs.append(part)
+    if segs:
+        return f"{root}/{'/'.join(segs)}", [f"{root}/"]
+    return f"{root}/", []
+
+
+
 def fetch_google_search(source):
     """Run one or more Serper API queries and return each unique result URL as
     a fetchable item.
@@ -565,6 +599,7 @@ def fetch_google_search(source):
     from config import SERPER_API_KEY
     if not SERPER_API_KEY:
         print(f"  ! {source['name']}: SERPER_API_KEY not set, skipping")
+        health.report(source["name"], "SERPER_API_KEY not set")
         return []
 
     queries = source.get("queries", [])
@@ -589,7 +624,7 @@ def fetch_google_search(source):
             )
             resp.raise_for_status()
             for r in resp.json().get("organic", []):
-                url = (r.get("link") or "").strip()
+                url, fallbacks = _serper_link(r)
                 title = (r.get("title") or "").strip()
                 snippet = (r.get("snippet") or "").strip()
                 if not url or url in seen_urls:
@@ -634,9 +669,11 @@ def fetch_google_search(source):
                 )):
                     continue
                 seen_urls.add(url)
-                raw_results.append({"url": url, "title": title, "snippet": snippet})
+                raw_results.append({"url": url, "fallbacks": fallbacks,
+                                    "title": title, "snippet": snippet})
         except Exception as e:
             print(f"  ! Serper query failed ({e}): {query[:60]}")
+            health.report(source["name"], f"Serper query failed: {e}")
 
     # fetch each new URL for the classifier
     items = []
@@ -645,10 +682,21 @@ def fetch_google_search(source):
         page_text = snippet  # fallback if page fetch fails
         meta_desc = ""
         try:
-            pr = requests.get(url, headers=headers_fetch, timeout=REQUEST_TIMEOUT)
-            pr.raise_for_status()
+            pr = None
+            for candidate in [url] + r.get("fallbacks", []):
+                try:
+                    pr = requests.get(candidate, headers=headers_fetch, timeout=REQUEST_TIMEOUT)
+                    pr.raise_for_status()
+                    url = candidate
+                    break
+                except Exception:
+                    pr = None
+            if pr is None:
+                raise ValueError("no candidate URL loaded")
             if "just a moment" in pr.text.lower() or "challenge-platform" in pr.text:
                 continue  # Cloudflare block, skip silently
+            if "google." in urlparse(pr.url).netloc:
+                continue  # landed on a Google page, not the opportunity
             soup = BeautifulSoup(pr.text, "html.parser")
             meta_desc = _meta_description(soup)  # grab before decomposing
             for t in soup(["script", "style", "nav", "footer", "header", "noscript", "img", "svg"]):
@@ -1014,6 +1062,7 @@ def fetch_instagram_grants(source):
 
     if not IG_USER_ID or not IG_ACCESS_TOKEN:
         print(f"  ! {source['name']}: IG credentials not set, skipping")
+        health.report(source["name"], "IG credentials not set")
         return []
 
     GRAPH_BASE = "https://graph.facebook.com/v26.0"
@@ -1150,6 +1199,7 @@ def fetch_instagram_grants(source):
         except Exception as e:
             msg = re.sub(r'access_token=[^&\s]+', 'access_token=***', str(e))
             print(f"  ! #{tag}: {msg}")
+            health.report(source["name"], f"#{tag}: {msg}")
 
     return items
 
@@ -1167,6 +1217,11 @@ CUSTOM_PARSERS = {
     "artprizes_com": fetch_artprizes_com,
     "instagram_grants": fetch_instagram_grants,
 }
+
+
+# Parsers whose sources always have listings; zero from them means broken.
+EXPECT_ITEMS = {"creative_australia", "bneart", "neon_marketplace",
+                "google_search", "instagram_grants"}
 
 
 def fetch_all():
@@ -1199,7 +1254,13 @@ def fetch_all():
             got = [it for it in got if it.get("title")]
 
             print(f"  {source['name']}: {len(got)} items")
+            # Zero from a source that always has listings means broken, not
+            # quiet: that is how the expired IG token and Serper looked.
+            if not got and source.get("parser") in EXPECT_ITEMS \
+                    and source["name"] not in health.problems():
+                health.report(source["name"], "returned 0 items")
             raw.extend(got)
         except Exception as e:
             print(f"  ! {source['name']} failed: {e}")
+            health.report(source["name"], e)
     return raw

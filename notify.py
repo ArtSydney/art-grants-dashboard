@@ -47,6 +47,11 @@ def _post_embeds(content, embeds):
         requests.post(DISCORD_WEBHOOK_URL, json=chunk_payload, timeout=20)
 
 
+def send_alert(text):
+    """A plain warning about the pipeline itself (a source is broken)."""
+    _post(f"\u26a0\ufe0f **art-grants-dashboard**: {text}")
+
+
 def _chunks(text, size):
     buf = ""
     for line in text.split("\n"):

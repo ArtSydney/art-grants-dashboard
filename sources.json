@@ -75,8 +75,8 @@
     "type": "html",
     "parser": "artshub_opportunities",
     "url": "https://www.artshub.com.au/opportunity/",
-    "enabled": true,
-    "note": "ArtsHub opportunity listings. Cloudflare intermittently blocks; parser handles it gracefully (0 items, no crash). Covers prizes, residencies, commissions, grants across all Australian arts."
+    "enabled": false,
+    "note": "Disabled Dec 2026: every request (listing, feed, sitemap) has returned 403 since at least Dec 1 -- deliberate bot protection, and the listings are a members' product. Re-enable only with permission or a licensed feed. Covers prizes, residencies, commissions, grants across all Australian arts."
   },
   {
     "name": "art-prizes.com",
