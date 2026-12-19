@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T09:43:52+11:00",
-  "count": 282,
-  "total": 496,
+  "generated": "2026-12-20T09:00:16+11:00",
+  "count": 296,
+  "total": 511,
   "disciplines": [
     "Painting",
     "Drawing",
@@ -20,31 +20,6 @@
     "Multidisciplinary"
   ],
   "items": [
-    {
-      "id": "1b769bca80577d832224e8a2050d0e5631cb06cc",
-      "source": "Instagram: art grants",
-      "title": "Open Call Closing Today 🇪🇸⁠",
-      "link": "https://www.instagram.com/p/DcyJ8ObIOms/",
-      "summary": "OPEN CALL CLOSING TODAY 🇪🇸⁠\n⁠\nLast chance to apply for Huge Gallery Barcelona, 18–20 September 2026.⁠\n⁠\nSubmit your work today. ✨⁠\n⁠\n#BarcelonaArt #ArtOpenCall #ExhibitInBarcelona #ContemporaryArt #ArtistOpportunity #HugeGallery",
-      "relevant": true,
-      "english": true,
-      "category": "Other",
-      "au_eligibility": "unclear",
-      "location_scope": "Unknown",
-      "eligibility_note": "",
-      "deadline": "2026-09-20",
-      "amount": "",
-      "entry_fee": "",
-      "description": "OPEN CALL CLOSING TODAY 🇪🇸⁠\n⁠\nLast chance to apply for Huge Gallery Barcelona, 18–20 September 2026.⁠\n⁠\nSubmit your work today.",
-      "curator": "",
-      "judge": "",
-      "art_forms": [
-        "Visual Arts"
-      ],
-      "first_seen": "2026-09-02",
-      "closing_soon_sent": true,
-      "status": "closed"
-    },
     {
       "id": "c5e6f7dfa77a3a0ed3923130827cc9f04cb78233",
       "source": "BNE Art: Opportunities",
@@ -5518,7 +5493,7 @@
       ],
       "first_seen": "2026-09-02",
       "closing_soon_sent": true,
-      "status": "active"
+      "status": "closed"
     },
     {
       "id": "ecec97a73cfdfe90487fdc2131db3d3d76dc0259",
@@ -5543,7 +5518,7 @@
       ],
       "first_seen": "2026-12-13",
       "closing_soon_sent": true,
-      "status": "active"
+      "status": "closed"
     },
     {
       "id": "809158fce35804235d678d27022b5e4fd1d9d993",
@@ -5669,6 +5644,31 @@
         "Visual Arts"
       ],
       "first_seen": "2026-11-28",
+      "closing_soon_sent": true,
+      "status": "active"
+    },
+    {
+      "id": "259c15c1dbf584c673faa3a047273ac3dc651930",
+      "source": "Instagram: art grants",
+      "title": "📣 Our open call for submissions to ‘Mono’ is live on curatorspace until December 21st! We’ve had som",
+      "link": "https://www.instagram.com/p/DhHw3mlRNvq/",
+      "summary": "📣 Our open call for submissions to ‘Mono’ is live on curatorspace until December 21st! We’ve had some fantastic responses so far; it always amazes us how artists interpret our themes 😃\n\nSo if you’re looking for a fantastic space to showcase your art in January 2027, follow the link above in our bio to read more details 🙌\n\n#opencallforartists \n#artopportunity \n#artopportunities \n#artopencall \n#opencallforart",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2026-12-21",
+      "amount": "",
+      "entry_fee": "",
+      "description": "We’ve had some fantastic responses so far; it always amazes us how artists interpret our themes 😃 So if you’re looking for a fantastic space to showcase your art in January 2027, f",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
       "closing_soon_sent": true,
       "status": "active"
     },
@@ -5922,6 +5922,33 @@
         "Photography"
       ],
       "first_seen": "2026-12-17",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "78354c3799fc19f4e673d958ca520c14f15534d8",
+      "source": "Instagram: art grants",
+      "title": "Imagine creating an artwork that becomes a permanent part of the landscape of Crete.",
+      "link": "https://www.instagram.com/p/DhIwxAnOvz8/",
+      "summary": "Imagine creating an artwork that becomes a permanent part of the landscape of Crete.\n\n🇬🇷 G. & A. Mamidakis Foundation Art Prize 2027\n\nAn international opportunity for artists working with materials, space, landscape and the relationship between art and nature.\n\nThe Foundation invites proposals for an original, large-scale sculptural installation designed for permanent outdoor display in Agios Nikolaos, Greece.\n\nWhat’s on offer?\n\n▪️ €15,000 artist award\n▪️ Separate funding for production and installation\n▪️ Inclusion in the Foundation’s art collection\n▪️ Permanent outdoor display\n▪️ Public unveiling in June 2027\n\nWho can apply?\n\nArtists working across sculpture, installation, sound installation, mixed media, natural materials, land art and environmental practices.\n\nIndividual artists and artistic duos from around the world are welcome to apply.\n\nAn especially interesting opportunity for those whose practice moves between contemporary art, craftsmanship and the natural environment.\n\n📍 Crete, Greece\n📅 Production: February-May 2027\n⏳ Deadline: 30 December, 23:59 Greek time\n\n🔗 Details & Apply via Eli.for.crafts channel - link in bio.\n➡️ Follow Eli for more opportunities in Europe and beyond.\n\n#Sculpture #Craft #ContemporaryCraft #ArtPrize #Eliforcrafts",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "2026-12-30",
+      "amount": "",
+      "entry_fee": "",
+      "description": "nt part of the landscape of Crete.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Sculpture",
+        "Installation",
+        "Mixed Media"
+      ],
+      "first_seen": "2026-12-19",
       "closing_soon_sent": false,
       "status": "active"
     },
@@ -6821,6 +6848,33 @@
       "status": "active"
     },
     {
+      "id": "97823dbc233648201c239c7e9f3975db76955d46",
+      "source": "Instagram: art grants",
+      "title": "Open Call | Beyond the Visible",
+      "link": "https://www.instagram.com/reel/DhI99C8xHIO/",
+      "summary": "Open Call | Beyond the Visible\n\nWhat lies beyond what we see?\n\nAtara Contemporary Gallery invites emerging and established artists from all backgrounds and nationalities to explore colour, form, texture and the space between the visible and the invisible.\n\nPainting, ceramics and sculpture are welcome, from figurative to abstract, experimental and conceptual practice.\n\nSubmission deadline: 10 January 2027\nExhibition: 15 January 2027\n\nTo apply, send your bio or portfolio to info@ataracontemporary.uk\nFull details via the link in our bio.\n\nAtara Contemporary Gallery\nwww.ataracontemporary.uk\n\n#opencall #callforartists #artopencall #londonopencall #emergingartists",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-01-10",
+      "amount": "",
+      "entry_fee": "",
+      "description": "What lies beyond what we see?",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting",
+        "Sculpture",
+        "Ceramics"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
       "id": "82c9d6ebd15ad6b9b0c0096fb8217192c2528c1b",
       "source": "BNE Art: Opportunities",
       "title": "TAKEOVER 2027 – Expressions of Interest",
@@ -7154,7 +7208,7 @@
       "source": "Artsoz prize registry",
       "title": "Glover Prize",
       "link": "https://www.johnglover.com.au/",
-      "summary": "Location: TAS, Australia. Medium: Landscape. Type: Landscape. Tags: landscape, major. Glover Prize | Australia's Most Prestigious Landscape Art Prize Skip to Content The John Glover Acquisitive Prize Celebrating the legacy of John Glover, The John Glover Art Prize (Glover Prize) has become one of Australia’s most significant awards for landscape painting, open to artists from anywhere in the world. More Info It is awarded annually by The John Glover Society Inc. for the work judged the best contemporary landscape painting of Tasmania. Landscape painting is defined in its broadest sense. The aim is to stimulate conversations about the meaning and possibilities expressed in the words landscape, painting and Tasmania. The winner receives $80,000 plus a bronze maquette of colonial artist John Glover, designed by Peter Corlett and valued at $5,000. The Glover Prize is acquisitive, selected from 42 works chosen by a panel of eminent judges. All other exhibited entries are eligible for the (non-acquisitive) People’s Choice Award of $3,000, the Children’s Choice Award of $500 and the Hangers' Choice Award of $500. Entry Conditions The Exhibition The exhibition of finalists’ paintings is held over the March long-weekend in the historic Falls Park Pavilion in Evandale, a village on the beautiful northern plains of Tasmania. Glover Prize 2027 Key Dates: Monday 27 July 2026 – Entries open at 10am (AEST) Friday 22 January 2027 – Entries close at 6pm (AEDT) Friday 5 February 2027 – Finalists announced online (selected artists also notified by email) Wednesday 3 March 2027 – Hangers’ Choice Award winner announced Friday 5 March 2027 – Official Exhibition opening & winner announced Saturday 6 March 2027 – Exhibition opening to the public at 10am (AEDT). Mon to Sat: 10am to 4pm, Sun: 9am to 4pm Tuesday 9 – Friday 12 March 2027 – Students days (Exhibition still open to the general public) Sunday 14 March 2027 – People’s & Children’s Choice Awards winners announced Sunday 14 March 2027 – Exhibition closure at 4pm (AEDT) More Info Glover Prize Virtual Exhibition Tour Experience the Glover Prize Exhibition from right inside your web browser. Virtual Tour 2026 Finalists View Exhibition Congratulations to the Finalists from Glover Prize 2026: Raymond Arnold The Road to Other – 24 May 2022 Graham Wilson Kunanyi Tors Sophia Hewson Denial of Tassie history Admission Prices All entry prices include a printed catalogue. Adults (18+) $15.00 Children (<18) FREE ENTRY Opening Hours The Glover Prize 2027 Exhibition is open to the public Saturday 6 March through to Sunday 14 March 2027. Monday – Saturday 10 a.m. – 4 p.m. Sundays 9 a.m. – 4 p.m. Latest News Join our Glover Mailing List Close this module Newsletter Subscribe to our newsletter to keep up-to-date on all our latest news Your email Email Submit About Back About Us Key Dates 2027 Glover Prize Judges Glover Society Associate Memberships FAQ Art and its Interpretations Education Conditions of Entry Exhibitions Back Glover Prize Winners Hangers' Choice Winners People's Choice Winners Children's Choice Winners Highly Commended 2026 Finalists Virtual Exhibition Our Partners Events Back Calendar Gallery Contact Visit",
+      "summary": "Location: TAS, Australia. Medium: Landscape. Type: Landscape. Tags: landscape, major. Glover Prize | Australia's Most Prestigious Landscape Art Prize Skip to Content The John Glover Acquisitive Prize Celebrating the legacy of John Glover, The John Glover Art Prize (Glover Prize) has become one of Australia’s most significant awards for landscape painting, open to artists from anywhere in the world. More Info It is awarded annually by The John Glover Society Inc. for the work judged the best contemporary landscape painting of Tasmania. Landscape painting is defined in its broadest sense. The aim is to stimulate conversations about the meaning and possibilities expressed in the words landscape, painting and Tasmania. The winner receives $80,000 plus a bronze maquette of colonial artist John Glover, designed by Peter Corlett and valued at $5,000. The Glover Prize is acquisitive, selected from 42 works chosen by a panel of eminent judges. All other exhibited entries are eligible for the (non-acquisitive) People’s Choice Award of $3,000, the Children’s Choice Award of $500 and the Hangers' Choice Award of $500. Entry Conditions The Exhibition The exhibition of finalists’ paintings is held over the March long-weekend in the historic Falls Park Pavilion in Evandale, a village on the beautiful northern plains of Tasmania. Glover Prize 2027 Key Dates: Monday 27 July 2026 – Entries open at 10am (AEST) Friday 22 January 2027 – Entries close at 6pm (AEDT) Friday 5 February 2027 – Finalists announced online (selected artists also notified by email) Wednesday 3 March 2027 – Hangers’ Choice Award winner announced Friday 5 March 2027 – Official Exhibition opening & winner announced Saturday 6 March 2027 – Exhibition opening to the public at 10am (AEDT). Mon to Sat: 10am to 4pm, Sun: 9am to 4pm Tuesday 9 – Friday 12 March 2027 – Students days (Exhibition still open to the general public) Sunday 14 March 2027 – People’s & Children’s Choice Awards winners announced Sunday 14 March 2027 – Exhibition closure at 4pm (AEDT) More Info Glover Prize Virtual Exhibition Tour Experience the Glover Prize Exhibition from right inside your web browser. Virtual Tour 2026 Finalists View Exhibition Congratulations to the Finalists from Glover Prize 2026: Peter Watts Exploring the South West Datsun Tran The giants are falling David Leece Leeawuleena Lake St Clair Shore 1 Admission Prices All entry prices include a printed catalogue. Adults (18+) $15.00 Children (<18) FREE ENTRY Opening Hours The Glover Prize 2027 Exhibition is open to the public Saturday 6 March through to Sunday 14 March 2027. Monday – Saturday 10 a.m. – 4 p.m. Sundays 9 a.m. – 4 p.m. Latest News Join our Glover Mailing List Close this module Newsletter Subscribe to our newsletter to keep up-to-date on all our latest news Your email Email Submit About Back About Us Key Dates 2027 Glover Prize Judges Glover Society Associate Memberships FAQ Art and its Interpretations Education Conditions of Entry Exhibitions Back Glover Prize Winners Hangers' Choice Winners People's Choice Winners Children's Choice Winners Highly Commended 2026 Finalists Virtual Exhibition Our Partners Events Back Calendar Gallery Contact Visit",
       "relevant": true,
       "english": true,
       "category": "Prize",
@@ -8831,6 +8885,57 @@
       "status": "active"
     },
     {
+      "id": "07fe75e68f7cc01c8ae44b8d1ab09d2ad1849b43",
+      "source": "Instagram: art grants",
+      "title": "Padmini Balasubramaniam is a contemporary visual artist whose work blends traditional Indian influen",
+      "link": "https://www.instagram.com/reel/DhHprTLovxb/",
+      "summary": "Padmini Balasubramaniam is a contemporary visual artist whose work blends traditional Indian influences with modern artistic expression. Working with acrylics and mixed media, she explores culture, identity and human emotions through bold colours, layered textures and symbolic motifs. Her distinctive style reimagines familiar cultural narratives through expressive forms and intricate details, bringing everyday stories to life.\n\nMeet her at: Hyderabad Art Awards 2027\n\nHyderabad Art Awards 2027 brings together 250 exceptional artworks for a prestigious 3-day exhibition at the State Gallery of Art, Hyderabad, where a distinguished Jury will evaluate the artworks in person.\n\nArtist benefits include:\n🖼️ 3-Day Gallery Exhibition\n🏆 Total ₹5 Lakhs in Awards for Top 50 Artists\n🥇 First prize ₹2.5 Lakhs Mazda Art Excellence Award\n🤝 Network with Art Buyers, Collectors, Connoisseurs, Architects & Interior Designers\n💰 Direct Opportunities to Showcase & Sell Your Art\n💯 0% Commission on Sales\n📜 Recognition, Certificate & Citation\n📸 Media Coverage & Visibility\n🌐 1-Year Online Gallery Representation for 50 Award Winners\n\nWhether you work in Oil, Acrylic, Watercolour, Pencil, Charcoal, Portrait, Figurative, Landscape, Wildlife, Abstract, Realism, Spiritual Art or Experimental Art — this is your opportunity to put your work before a serious art audience.\n\n📅 26, 27, 28 March 2027\n📍 State Gallery of Art, Hyderabad\n⏳ Registrations open | Limited to 250 artworks\n\nStep forward. Showcase your talent.",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-03-28",
+      "amount": "",
+      "entry_fee": "",
+      "description": "rtist whose work blends traditional Indian influences with modern artistic expression.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting",
+        "Mixed Media"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "ec2ec87f8a9fd52159ea4f3c70984ad3c96d4b87",
+      "source": "Instagram: art grants",
+      "title": "KTS Keerthy is a self-taught artist and Cost & Management Accountant who has successfully balanced a",
+      "link": "https://www.instagram.com/reel/DhHnl3Uo7Mw/",
+      "summary": "KTS Keerthy is a self-taught artist and Cost & Management Accountant who has successfully balanced a demanding corporate career at Larsen & Toubro with her lifelong passion for art. Her creative journey reflects a deep connection with colours and imagination, earning her recognition in a corporate art competition where she received an award from Fida Hussain, nephew of the legendary M.F. Hussain. Through her work, she celebrates the beauty of artistic expression and the emotions that bring art to life.\n\nMeet her at: Hyderabad Art Awards 2027\n\nHyderabad Art Awards 2027 brings together 250 exceptional artworks for a prestigious 3-day exhibition at the State Gallery of Art, Hyderabad, where a distinguished Jury will evaluate the artworks in person.\n\nArtist benefits include:\n🖼️ 3-Day Gallery Exhibition\n🏆 Total ₹5 Lakhs in Awards for Top 50 Artists\n🥇 First prize ₹2.5 Lakhs Mazda Art Excellence Award\n🤝 Network with Art Buyers, Collectors, Connoisseurs, Architects & Interior Designers\n💰 Direct Opportunities to Showcase & Sell Your Art\n💯 0% Commission on Sales\n📜 Recognition, Certificate & Citation\n📸 Media Coverage & Visibility\n🌐 1-Year Online Gallery Representation for 50 Award Winners\n\nWhether you work in Oil, Acrylic, Watercolour, Pencil, Charcoal, Portrait, Figurative, Landscape, Wildlife, Abstract, Realism, Spiritual Art or Experimental Art — this is your opportunity to put your work before a serious art audience.\n\n📅 26, 27, 28 March 2027\n📍 State Gallery of Art, Hyderabad\n⏳ Regis",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-03-28",
+      "amount": "",
+      "entry_fee": "",
+      "description": "agement Accountant who has successfully balanced a demanding corporate career at Larsen & Toubro with her lifelong passion for art.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
       "id": "30980d36d7b8db5d545ff99450880f1744d103d7",
       "source": "Neon Marketplace",
       "title": "Promote your events for free on What's On",
@@ -9286,6 +9391,36 @@
         "Visual Arts"
       ],
       "first_seen": "2026-12-10",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "a2ab026d7fe1fd714e5e1f7a37e8e98a11c21d42",
+      "source": "Instagram: art grants",
+      "title": "OPEN CALL — Kyoto City KYOCERA Museum of Art",
+      "link": "https://www.instagram.com/p/DhHx8dHiLsi/",
+      "summary": "OPEN CALL — Kyoto City KYOCERA Museum of Art\n> 24 May 2027 | Group Exhibition\n> We are inviting contemporary artists from around the world to submit works for our curated group exhibition at the iconic Kyoto City KYOCERA Museum of Art.\n> Spanning painting, sculpture, photography, installation, and digital media, this exhibition brings together diverse artistic voices in a dialogue between heritage and contemporary vision.\n> • Exhibition Date: 24 May 2027\n> • Venue: Kyoto City KYOCERA Museum of Art, Kyoto, Japan\n> • Application Deadline: 30 April 2027\n> • Mediums: All visual art mediums welcome\n> Comment “KYOTO” below and we will send the full exhibition guidelines and application link directly to your DM. 📩\n> #KyotoArt #KyotoCityKyoceraMuseumOfArt #ArtOpenCall #ContemporaryArt #CallForArtists GroupExhibition ArtExhibition InternationalArtists CuratedExhibition FineArt\n> \n方案二：短促吸睛风（适合 Reels 或双图轮播，快速拉升评论互动）\n> Exhibit your work at the Kyoto City KYOCERA Museum of Art on 24 May 2027. 🏛️\n> Open to international & local artists across all mediums — painting, sculpture, photography, installation, and multimedia.\n> 📅 Exhibition: 24 May 2027\n> ⏳ Deadline: 30 April 2027\n> 👇 Want the details?\n> Comment “KYOTO” and I’ll DM you the official application link & curatorial guidelines.\n> CallForArtists OpenCall KyotoExhibition ContemporaryArtists",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "2027-04-30",
+      "amount": "",
+      "entry_fee": "",
+      "description": "Group Exhibition\n> We are inviting contemporary artists from around the world to submit works for our curated group exhibition at the iconic Kyoto City KYOCERA Museum of Art.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting",
+        "Sculpture",
+        "Photography",
+        "Digital/New Media",
+        "Installation",
+        "Mixed Media"
+      ],
+      "first_seen": "2026-12-19",
       "closing_soon_sent": false,
       "status": "active"
     },
@@ -10843,6 +10978,31 @@
       "status": "active"
     },
     {
+      "id": "6f3a5df07506e5649ce6a0a169865470610650f4",
+      "source": "Instagram: art grants",
+      "title": "Nouvel ajout sur Décroche. Avant le 31 janvier : exposer au salon Art-o-rama et viser un prix de 2 0",
+      "link": "https://www.instagram.com/p/DhI8PL3GymW/",
+      "summary": "Nouvel ajout sur Décroche. Avant le 31 janvier : exposer au salon Art-o-rama et viser un prix de 2 000 €.\n\nLe salon Art-o-rama sélectionne quatre artistes et quatre designers pour ses Showrooms, à Marseille du 27 au 29 août 2027, en lice pour le Prix Région Sud Art et le Prix Région Sud Design. Côté art, il faut un DNSEP obtenu depuis cinq ans au plus dans une école de la région Sud ; côté design, un diplôme de moins de cinq ans et des études ou une résidence en Provence-Alpes-Côte d'Azur. Chaque lauréat reçoit 2 000 €, avec en plus une résidence à Moly-Sabata et une exposition pour l'art, un espace d'exposition à l'édition suivante pour le design.\n\nLien officiel et fiche complète sur decroche.art (lien en bio).\n\n———\n\nNew on Décroche. Deadline 31 January: show at the Art-o-rama fair and compete for a €2,000 prize.\n\nThe Art-o-rama fair is selecting four artists and four designers for its Showrooms in Marseille from 27 to 29 August 2027, competing for the Prix Région Sud Art and the Prix Région Sud Design. Art applicants need a DNSEP awarded within the last five years by an art school in the Région Sud; design applicants must have graduated within five years and studied or live in Provence-Alpes-Côte d'Azur. Each winner receives €2,000, plus a residency at Moly-Sabata and an exhibition for art, or an exhibition space at the next edition for design.\n\nOfficial link and full listing on decroche.art (link in bio).\n\n#prixartistique #jeunecreation #artsvisuels #artprize #artistopenca",
+      "relevant": true,
+      "english": true,
+      "category": "Residency",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "2027-08-29",
+      "amount": "",
+      "entry_fee": "",
+      "description": "Le salon Art-o-rama sélectionne quatre artistes et quatre designers pour ses Showrooms, à Marseille du 27 au 29 août 2027, en lice pour le Prix Région Sud Art et le Prix Région Sud",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
       "id": "a58e23fe1f701e5755fca9d954c6ccf7c323f4c6",
       "source": "BNE Art: Opportunities",
       "title": "MiSHŌ Residency 2027",
@@ -10889,6 +11049,31 @@
         "Visual Arts"
       ],
       "first_seen": "2026-12-07",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "704258c84c01a9e4221cfbd338e2266950cec353",
+      "source": "Instagram: art grants",
+      "title": "Rep &#8211; Licensing Open Call",
+      "link": "https://www.instagram.com/p/DhI0H6ODq08/",
+      "summary": "Rep &#8211; Licensing Open Call\r\n\r\nDeadline: Dec 31, 2027\r\nEligibility: International\nLocation: New York, NY, USA\r\n\r\nFull details at deadlinecalls.com 🔗\r\n\r\n#opencall #callforartists #artopportunity #artgrant #artistcall\n\n📷 Photo: Shubham Nayak / Unsplash",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "2027-12-31",
+      "amount": "",
+      "entry_fee": "",
+      "description": "Location: New York, NY, USA Full details at deadlinecalls.com 🔗 #opencall #callforartists #artopportunity #artgrant #artistcall 📷",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
       "closing_soon_sent": false,
       "status": "active"
     },
@@ -11138,7 +11323,7 @@
       "source": "Artsoz prize registry",
       "title": "Wynne Prize",
       "link": "https://www.artgallery.nsw.gov.au/prizes/wynne/",
-      "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Wynne Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936 1935 1934 1933 1932 1931 1930 1929 1928 1927 1926 1925 1924 1923 1922 1921 1920 1919 1918 1917 1916 1915 1914 1913 1912 1911 1910 1909 1908 1907 1906 1905 1904 1903 1902 1901 1900 1899 1898 1897",
+      "summary": "Location: NSW, Australia. Medium: Landscape / figure sculpture. Type: Landscape / sculpture. Tags: landscape, sculpture. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
       "relevant": true,
       "english": true,
       "category": "Prize",
@@ -11148,7 +11333,7 @@
       "deadline": "",
       "amount": "",
       "entry_fee": "",
-      "description": "",
+      "description": "Client Challenge A required part of this site couldn’t load.",
       "curator": "",
       "judge": "",
       "art_forms": [
@@ -11163,7 +11348,7 @@
       "source": "Artsoz prize registry",
       "title": "Sulman Prize",
       "link": "https://www.artgallery.nsw.gov.au/prizes/sulman/",
-      "summary": "Location: NSW, Australia. Medium: Painting. Type: Subject / genre / mural. Tags: painting, mural. Sir John Sulman Prize | Art Gallery of NSW We acknowledge the Gadigal, the traditional custodians of the Country on which the Art Gallery of New South Wales stands. Continue 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2002 2001 2000 1999 1998 1997 1996 1995 1994 1993 1991/92 1990 1989 1988 1987 1986 1985 1984 1983 1982 1981 1980 1979 1978 1977 1976 1975 1974 1973 1972 1971 1970 1969 1968 1967 1966 1965 1964 1963 1962 1961 1960 1959 1958 1957 1956 1955 1954 1953 1952 1951 1950 1949 1948 1947 1946 1945 1944 1943 1942 1941 1940 1939 1938 1937 1936",
+      "summary": "Location: NSW, Australia. Medium: Painting. Type: Subject / genre / mural. Tags: painting, mural. Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
       "relevant": true,
       "english": true,
       "category": "Prize",
@@ -11173,7 +11358,7 @@
       "deadline": "",
       "amount": "",
       "entry_fee": "",
-      "description": "",
+      "description": "Client Challenge A required part of this site couldn’t load.",
       "curator": "",
       "judge": "",
       "art_forms": [
@@ -12763,6 +12948,206 @@
         "Painting"
       ],
       "first_seen": "2026-12-18",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "6200156c1f2fa136481aeb8dcd843d16cbc8985f",
+      "source": "art-prizes.com",
+      "title": "The Harold and Agnes Richardson Drawing Prize",
+      "link": "https://www.art-prizes.com/ArtPrize/The-Harold-and-Agnes-Richardson-Drawing-Prize",
+      "summary": "Deadline: 27/01/2027. Opens: 09/10/2026. Prize: AUD $2,200. Location: QLD, Australia. Eligibility: National Entries. Genre: Drawing",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "eligible",
+      "location_scope": "Australia",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "$2,200",
+      "entry_fee": "",
+      "description": "",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Drawing"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "ef93e6fb6b86d74ad3c545bffb0674fe2415bae2",
+      "source": "Instagram: art grants",
+      "title": "This.is your last chance to grab those last minute Christmas presents tomorrow mean.whilespace",
+      "link": "https://www.instagram.com/p/DhJLTVuiC4M/",
+      "summary": "This.is your last chance to grab those last minute Christmas presents tomorrow mean.whilespace\nOur pop up shop has so many beautiful handmade arts and crafts including cards and prints, jewellery,.mosaics, enamelled pieces.and.much, much more!!! Come along 11-4pm tomorrow to see the wonderful items \nartsite.ltd  are very excited to have secured funding to run events in 19 Canal Walk.\n brunelswindon for the next 3 months thanks to funding from swindonculturecollective \nWe will be releasing the full program of events nearer the time but meanwhile we are looking for art to be displayed alongside the events and activities.\nIf you would like to have your work featured in the Winter themed exhibition just get in touch.\nSome ideas for inspiration:\nMidwinter\nWinter solstice\nCold/ice\nFrosty landscapes\nSnowman\nArctic\nSkiing\nHibernation \nCozy\nAnimals\nGlacial\nFREE TO SUBMIT \nIf you have some artwork that fits the brief \nAny medium considered \nJust DM this page with a description and size \nWork will need to be dropped at the venue on \nMonday 7th December \nWatch out for other themes in Jan and Feb.\n#artopencall\n#winterthemedart\n#winterwonderland\n#artistcommunity",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "Free",
+      "description": "Christmas presents tomorrow mean.whilespace\nOur pop up shop has so many beautiful handmade arts and crafts including cards and prints, jewellery,.mosaics, enamelled pieces.and.much",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Mixed Media"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "d78d55a2323fab4deac3c3db12d98bb6bd15966d",
+      "source": "Instagram: art grants",
+      "title": "Ox-Bow Summer Fellowship 2027",
+      "link": "https://www.instagram.com/p/DhJIz49F7Ef/",
+      "summary": "Ox-Bow Summer Fellowship 2027\n\nThe Ox-Bow Summer Fellowship 2027, hosted by Ox-Bow School of Art, offers a twelve-week program including studio, room & board, a $300 weekly stipend, and a travel stipend. Exhibitions are also held in Chicago.\n\n🌴👀🌴\nFull details on the site\n\nopencallradar.com\n\n#artopencall #artopencalls #opencallforartists #callforartists #art #opencallradar",
+      "relevant": true,
+      "english": true,
+      "category": "Fellowship",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "$300",
+      "entry_fee": "",
+      "description": "The Ox-Bow Summer Fellowship 2027, hosted by Ox-Bow School of Art, offers a twelve-week program including studio, room & board, a $300 weekly stipend, and a travel stipend.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "90417d1b9470fcd69ec776e8e89f60468b6bccff",
+      "source": "Instagram: art grants",
+      "title": "Tomorrow is the last chance to see the beautiful pieces of artwork that will be on display as part o",
+      "link": "https://www.instagram.com/reel/DhJG0NsIzxm/",
+      "summary": "Tomorrow is the last chance to see the beautiful pieces of artwork that will be on display as part of our Winter themed art exhibition as well as visiting our pop up Christmas shop selling beautiful local hand made decorations and gifts!!\n 11-4pm Sunday \n\nartsite.ltd  are very excited to have secured funding to run events in 19 Canal Walk.\n brunelswindon for the next 3 months thanks to funding from swindonculturecollective \nWe will be releasing the full program of events nearer the time but meanwhile we are looking for art to be displayed alongside the events and activities.\nIf you would like to have your work featured in the Winter themed exhibition just get in touch.\nSome ideas for inspiration:\nMidwinter\nWinter solstice\nCold/ice\nFrosty landscapes\nSnowman\nArctic\nSkiing\nHibernation \nCozy\nAnimals\nGlacial\nFREE TO SUBMIT \nIf you have some artwork that fits the brief \nAny medium considered \nJust DM this page with a description and size \nWork will need to be dropped at the venue on \nMonday 7th December \nWatch out for other themes in Jan and Feb.\n#artopencall\n#winterthemedart\n#winterwonderland\n#artistcommunity",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "Free",
+      "description": "ieces of artwork that will be on display as part of our Winter themed art exhibition as well as visiting our pop up Christmas shop selling beautiful local hand made decorations and",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Mixed Media"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "8c9607f2c59762b71c6a1488815ce431e31c6f4d",
+      "source": "Instagram: art grants",
+      "title": "OPEN CALL: WARP Wood Fellowships 2027 & 2028",
+      "link": "https://www.instagram.com/p/DhIfnGsDpUp/",
+      "summary": "OPEN CALL: WARP Wood Fellowships 2027 & 2028\n\nThe Museum for Art in Wood invites artists working in wood globally to apply for its annual two-month Windgate Arts Residency Program in Wood (WARP). This collaborative residency, running from early June to early August, culminates in a group exhibition at the Museum.\n\n🌴👀🌴\nFull details on the site\n\nopencallradar.com\n\n#artopencall #artopencalls #opencallforartists #callforartists #art #opencallradar",
+      "relevant": true,
+      "english": true,
+      "category": "Fellowship",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "",
+      "description": "The Museum for Art in Wood invites artists working in wood globally to apply for its annual two-month Windgate Arts Residency Program in Wood (WARP).",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "070d7f9c6e00b0a1117b80ad87ef13b6ac377c4a",
+      "source": "Instagram: art grants",
+      "title": "OPEN CALL | Memory & Dreamscape — International Online Group Exhibition 2026",
+      "link": "https://www.instagram.com/p/DhIebv1o0Bw/",
+      "summary": "OPEN CALL | Memory & Dreamscape — International Online Group Exhibition 2026\n\nHow much of what we remember is real, and how much has been reshaped by our imagination?\n\nNo. 35 Gallery invites artists worldwide to explore the fascinating relationship between memory, dreams, and imagination.\n\nFrom childhood memories, forgotten places, familiar faces, and personal histories to surreal landscapes, subconscious experiences, and imagined realities, we welcome diverse artistic interpretations of this theme.\n\nWhether your practice is deeply personal, figurative, abstract, surreal, or experimental, we would love to see how you translate your memories and inner worlds into visual art.\n\n✦ Open to emerging and established artists worldwide\n✦ All visual art mediums and styles welcome\n✦ Free submission\n✦ £15.50 participation fee per selected artwork\n✦ Professionally curated online exhibition\n✦ Digital exhibition catalogue\n✦ Certificate of Participation\n✦ International exposure and social media promotion\n\nComment “DETAILS” to receive the application link directly in your DM.\n\nWe look forward to discovering your memories, dreams, and the spaces in between.\n.\n#OpenCall #CallForArtists #ArtistOpportunity #ArtOpenCall",
+      "relevant": true,
+      "english": true,
+      "category": "Other",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "",
+      "description": "line Group Exhibition 2026 How much of what we remember is real, and how much has been reshaped by our imagination?",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "fed897879872bb451ee47c7bff0cdd99a6cfe40f",
+      "source": "Instagram: art grants",
+      "title": "2027 Theories of Architecture Fellowship Program",
+      "link": "https://www.instagram.com/p/DhH2acqjTxe/",
+      "summary": "2027 Theories of Architecture Fellowship Program\n\nThe Theories of Architecture Fellowship Program (ToAFP) at TU Delft offers a visiting research fellowship in the Netherlands for scholars, practitioners, and collectives working in spatial or architectural theory.\n\n🌴👀🌴\nFull details on the site\n\nopencallradar.com\n\n#artopencall #artopencalls #opencallforartists #callforartists #art #opencallradar",
+      "relevant": true,
+      "english": true,
+      "category": "Fellowship",
+      "au_eligibility": "unclear",
+      "location_scope": "Unknown",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "",
+      "description": "The Theories of Architecture Fellowship Program (ToAFP) at TU Delft offers a visiting research fellowship in the Netherlands for scholars, practitioners, and collectives working in",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Visual Arts"
+      ],
+      "first_seen": "2026-12-19",
+      "closing_soon_sent": false,
+      "status": "active"
+    },
+    {
+      "id": "218ea2ec5736814d5d8d3801df02fb3d47b6d404",
+      "source": "Instagram: art grants",
+      "title": "Dr Rastogi is a contemporary Indian artist and the creator of ‘NeoFolkism’, a distinctive artistic s",
+      "link": "https://www.instagram.com/reel/DhHnNmRIdlu/",
+      "summary": "Dr Rastogi is a contemporary Indian artist and the creator of ‘NeoFolkism’, a distinctive artistic style blending Indian folk traditions, geometric abstraction and modern visual narratives. His works explore memory, culture, spirituality and human emotions through vibrant colours and rhythmic patterns.\n\nAfter a distinguished career in academia and corporate leadership, including associations with IIT Kanpur, IIM Mumbai and leading technology companies, he returned to his lifelong passion for painting. In the past year, he has held three solo exhibitions and participated in four All India Art Festivals. His works feature in private and corporate collections across India and internationally.\n\nMeet him at: Hyderabad Art Awards 2027\n\nHyderabad Art Awards 2027 brings together 250 exceptional artworks for a prestigious 3-day exhibition at the State Gallery of Art, Hyderabad, where a distinguished Jury will evaluate the artworks in person.\n\nArtist benefits include:\n🖼️ 3-Day Gallery Exhibition\n🏆 Total ₹5 Lakhs in Awards for Top 50 Artists\n🥇 First prize ₹2.5 Lakhs Mazda Art Excellence Award\n🤝 Network with Art Buyers, Collectors, Connoisseurs, Architects & Interior Designers\n💰 Direct Opportunities to Showcase & Sell Your Art\n💯 0% Commission on Sales\n📜 Recognition, Certificate & Citation\n📸 Media Coverage & Visibility\n🌐 1-Year Online Gallery Representation for 50 Award Winners\n\nWhether you work in Oil, Acrylic, Watercolour, Pencil, Charcoal, Portrait, Figurative, Landscape, Wildlife, Abs",
+      "relevant": true,
+      "english": true,
+      "category": "Prize",
+      "au_eligibility": "unclear",
+      "location_scope": "International",
+      "eligibility_note": "",
+      "deadline": "",
+      "amount": "",
+      "entry_fee": "",
+      "description": "creator of ‘NeoFolkism’, a distinctive artistic style blending Indian folk traditions, geometric abstraction and modern visual narratives.",
+      "curator": "",
+      "judge": "",
+      "art_forms": [
+        "Painting"
+      ],
+      "first_seen": "2026-12-19",
       "closing_soon_sent": false,
       "status": "active"
     }
