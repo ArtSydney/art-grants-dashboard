@@ -8041,7 +8041,7 @@
     ],
     "first_seen": "2026-08-30",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "f5566b3d0974361e466c02c47762b08460a9dab2": {
     "id": "f5566b3d0974361e466c02c47762b08460a9dab2",
@@ -8264,7 +8264,7 @@
     ],
     "first_seen": "2026-08-30",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "d804f0479e9cf9584dcf64b45065526bc47a8076": {
     "id": "d804f0479e9cf9584dcf64b45065526bc47a8076",
@@ -8289,7 +8289,7 @@
     ],
     "first_seen": "2026-08-30",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "970c16b7c14e9bdd8d312a4b647c30ce65b2a493": {
     "id": "970c16b7c14e9bdd8d312a4b647c30ce65b2a493",
@@ -10079,7 +10079,7 @@
     ],
     "first_seen": "2026-09-01",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "c8dceb30463134b11d5398348c0aa80ff8250a57": {
     "id": "c8dceb30463134b11d5398348c0aa80ff8250a57",
@@ -15212,7 +15212,7 @@
     ],
     "first_seen": "2026-09-13",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "fb774ce08ad292b1ae5d0de32974d626638ef3ee": {
     "id": "fb774ce08ad292b1ae5d0de32974d626638ef3ee",
@@ -19278,7 +19278,7 @@
     ],
     "first_seen": "2026-09-23",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "c07bcd8f34bce8b2cc84b742cab6e61622611dff": {
     "id": "c07bcd8f34bce8b2cc84b742cab6e61622611dff",
@@ -24141,7 +24141,7 @@
     ],
     "first_seen": "2026-10-07",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "fc194c341f236ca9f4e46cff8601cd3966d59611": {
     "id": "fc194c341f236ca9f4e46cff8601cd3966d59611",
@@ -24742,7 +24742,7 @@
     ],
     "first_seen": "2026-10-09",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "fc6f55381c49425c4e8511697abf01e7fe59279e": {
     "id": "fc6f55381c49425c4e8511697abf01e7fe59279e",
@@ -30571,7 +30571,8 @@
     ],
     "first_seen": "2026-11-30",
     "closing_soon_sent": false,
-    "status": "active"
+    "status": "suppressed",
+    "superseded_by": "6fa445cc49f5b59653422655e8821d0ebe1edafd"
   },
   "0c001b8edb26b8339b9aaa92451cf37c555432ad": {
     "id": "0c001b8edb26b8339b9aaa92451cf37c555432ad",
@@ -32972,7 +32973,7 @@
     ],
     "first_seen": "2026-12-09",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "6e72775cacf583bba0b5a11123d1f20e2578694e": {
     "id": "6e72775cacf583bba0b5a11123d1f20e2578694e",
@@ -33756,7 +33757,7 @@
     ],
     "first_seen": "2026-12-11",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "f33775d08b37a13b4a4fdfc8ec1599fdd1cb239d": {
     "id": "f33775d08b37a13b4a4fdfc8ec1599fdd1cb239d",
@@ -33987,7 +33988,7 @@
     ],
     "first_seen": "2026-12-11",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "445e6f9b2edfe928855a325efad939d97ac76e73": {
     "id": "445e6f9b2edfe928855a325efad939d97ac76e73",
@@ -34389,7 +34390,7 @@
     ],
     "first_seen": "2026-12-12",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "78b3aa6ee2944fc5c440469aabb544eed96a201b": {
     "id": "78b3aa6ee2944fc5c440469aabb544eed96a201b",
@@ -34414,7 +34415,7 @@
     ],
     "first_seen": "2026-12-12",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "4423dc33156f081bcb934e5f141dd474d7d90cc8": {
     "id": "4423dc33156f081bcb934e5f141dd474d7d90cc8",
@@ -35155,7 +35156,8 @@
     ],
     "first_seen": "2026-12-14",
     "closing_soon_sent": false,
-    "status": "active"
+    "status": "suppressed",
+    "superseded_by": "a03c7f8ed25b671dc17672866403ad7a9572b279"
   },
   "67c04ab908fbba2313ee16aadb2da8927d3b1c2f": {
     "id": "67c04ab908fbba2313ee16aadb2da8927d3b1c2f",
@@ -36239,7 +36241,7 @@
     ],
     "first_seen": "2026-12-16",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "7a868910784ebf2ae0b24eb8950cd62297b172c8": {
     "id": "7a868910784ebf2ae0b24eb8950cd62297b172c8",
@@ -37019,7 +37021,7 @@
     ],
     "first_seen": "2026-12-18",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "8e436b45952fb962cf61c34db30193622b9cbd02": {
     "id": "8e436b45952fb962cf61c34db30193622b9cbd02",
@@ -37046,7 +37048,7 @@
       "Photography"
     ],
     "first_seen": "2026-12-18",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "b3b9bbb39aef558d3a2860aa4a452e4245c27394": {
@@ -38054,7 +38056,7 @@
       "Illustration"
     ],
     "first_seen": "2026-12-20",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "1b287968701c15d1d2b651d8ada0976a92d0d2df": {
@@ -38475,7 +38477,7 @@
     ],
     "first_seen": "2026-12-22",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "4956f661c6a1047edda5f5cfe535b627613cb860": {
     "id": "4956f661c6a1047edda5f5cfe535b627613cb860",
@@ -39888,7 +39890,7 @@
     ],
     "first_seen": "2026-12-24",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "3eecc82f66e3939457959ac69b7f085061690d49": {
     "id": "3eecc82f66e3939457959ac69b7f085061690d49",
@@ -40063,7 +40065,7 @@
     ],
     "first_seen": "2026-12-24",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "6428e806aad690aac9e7d4d2c425a0e7ab1b7f33": {
     "id": "6428e806aad690aac9e7d4d2c425a0e7ab1b7f33",
@@ -40088,7 +40090,8 @@
     ],
     "first_seen": "2026-12-25",
     "closing_soon_sent": false,
-    "status": "needs_review"
+    "status": "suppressed",
+    "superseded_by": "ea6de29fb8f1954d283a406a2667dadd4be02f9c"
   },
   "1982e48bef7107855492cf67aa34b5fe91e07053": {
     "id": "1982e48bef7107855492cf67aa34b5fe91e07053",
@@ -41510,7 +41513,7 @@
       "Visual Arts"
     ],
     "first_seen": "2026-12-30",
-    "closing_soon_sent": false,
+    "closing_soon_sent": true,
     "status": "active"
   },
   "654061ad44c6907f11f1da6c3723cda504f367f5": {
@@ -41861,7 +41864,7 @@
     ],
     "first_seen": "2026-12-20",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "55580f5b922d2b552bd0a4107422bd230860af1c": {
     "id": "55580f5b922d2b552bd0a4107422bd230860af1c",
@@ -42080,7 +42083,7 @@
     ],
     "first_seen": "2026-12-31",
     "closing_soon_sent": true,
-    "status": "active"
+    "status": "closed"
   },
   "1a267aad651f363e96d72224a32c7d9b6b8bc657": {
     "id": "1a267aad651f363e96d72224a32c7d9b6b8bc657",
@@ -42319,6 +42322,710 @@
     ],
     "first_seen": "2026-12-31",
     "closing_soon_sent": false,
+    "status": "active"
+  },
+  "0d11e384216afff7d11df954c0b066f9db68eb87": {
+    "id": "0d11e384216afff7d11df954c0b066f9db68eb87",
+    "source": "Calendar for Artists",
+    "title": "Reflections in Grey Art Competition",
+    "link": "https://calendarforartists.com/events/reflections-in-grey-art-competition/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "5b0490339162451807551e4cacc70b4973330628": {
+    "id": "5b0490339162451807551e4cacc70b4973330628",
+    "source": "Calendar for Artists",
+    "title": "Light & Shadow 2027",
+    "link": "https://calendarforartists.com/events/light-shadow-2027/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "6fa445cc49f5b59653422655e8821d0ebe1edafd": {
+    "id": "6fa445cc49f5b59653422655e8821d0ebe1edafd",
+    "source": "Calendar for Artists",
+    "title": "Photography of the Year 2026 Grid Photo Gallery",
+    "link": "https://calendarforartists.com/events/photography-of-the-year-2026-grid-photo-gallery/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2026-11-30",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "71c77b83fc9ff5ae47e8a898529b85290e3b47a8": {
+    "id": "71c77b83fc9ff5ae47e8a898529b85290e3b47a8",
+    "source": "Calendar for Artists",
+    "title": "Nillumbik Prize for Contemporary Art 2027",
+    "link": "https://calendarforartists.com/events/nillumbik-prize-for-contemporary-art-2027/",
+    "summary": "Nillumbik Prize for Contemporary Art 2027",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "c801cb17d1058da3fb7de0f4545c0ab785fa26f4"
+  },
+  "f17592441524cd2791bbf3c7c26f0a0c347ff203": {
+    "id": "f17592441524cd2791bbf3c7c26f0a0c347ff203",
+    "source": "Calendar for Artists",
+    "title": "JuggernART | Free International Illustration Contest (18+)",
+    "link": "https://calendarforartists.com/events/juggernart-free-international-illustration-contest-18/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "d4bf169f4373da6490cd5332c0aa14f1668fc167": {
+    "id": "d4bf169f4373da6490cd5332c0aa14f1668fc167",
+    "source": "Calendar for Artists",
+    "title": "2027 Ravenswood Australian Women’s Art Prize",
+    "link": "https://calendarforartists.com/events/2027-ravenswood-australian-womens-art-prize/",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "6a14c94dbc2fbacbd564c36d84401d77799b6d39"
+  },
+  "aa22d0a8ba4bb7758e1fcb8857d295ebc2e53def": {
+    "id": "aa22d0a8ba4bb7758e1fcb8857d295ebc2e53def",
+    "source": "Calendar for Artists",
+    "title": "The Lester Prize Youth Awards",
+    "link": "https://calendarforartists.com/events/the-lester-prize-youth-awards-2/",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "2dceb4c6234ee97b76167e2a4f29c728abf56d64": {
+    "id": "2dceb4c6234ee97b76167e2a4f29c728abf56d64",
+    "source": "Calendar for Artists",
+    "title": "BBA Photography Prize 2027",
+    "link": "https://calendarforartists.com/events/bba-photography-prize-2027/",
+    "summary": "BBA Photography Prize 2027",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Photography"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "83d683f22915f2083d393ed247e58eb8d8c05dbb": {
+    "id": "83d683f22915f2083d393ed247e58eb8d8c05dbb",
+    "source": "Calendar for Artists",
+    "title": "Eurostars Hotel Company Jerez Photography Award",
+    "link": "https://calendarforartists.com/events/eurostars-hotel-company-jerez-photography-award/",
+    "summary": "Eurostars Hotel Company Jerez Photography Award",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Photography"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "3fbb7d38ed288ec37f737d3d68791caf27454706": {
+    "id": "3fbb7d38ed288ec37f737d3d68791caf27454706",
+    "source": "Calendar for Artists",
+    "title": "Wololoom S01 – Founding Collection: International Dress Design Contest",
+    "link": "https://calendarforartists.com/events/wololoom-s01-founding-collection-international-dress-design-contest/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "ac153c44d178d38f628ac34b2c543478090966c0": {
+    "id": "ac153c44d178d38f628ac34b2c543478090966c0",
+    "source": "Calendar for Artists",
+    "title": "Huge Gallery Berlin – Open Call for Artists (April 2027)",
+    "link": "https://calendarforartists.com/events/huge-gallery-berlin-open-call-for-artists-april-2027/",
+    "summary": "Huge Gallery Berlin – Open Call for Artists (April 2027)",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "f25b14433be64b0a89dafb215dbe20f83f95365a": {
+    "id": "f25b14433be64b0a89dafb215dbe20f83f95365a",
+    "source": "Calendar for Artists",
+    "title": "Brighton Artist Showcase Open Call – Arrival Gallery",
+    "link": "https://calendarforartists.com/events/brighton-artist-showcase-open-call-arrival-gallery/",
+    "summary": "Brighton Artist Showcase Open Call – Arrival Gallery",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "94c2451afa3a847776ac7683324923a92163a919": {
+    "id": "94c2451afa3a847776ac7683324923a92163a919",
+    "source": "Calendar for Artists",
+    "title": "Anthology Cover Art Competition 2027",
+    "link": "https://calendarforartists.com/events/anthology-cover-art-competition-2027/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "d9aa54900fadaf67d49650b613da09d03bcfd638"
+  },
+  "9bd154df0553b2d86757ac3fc11c0a643b802720": {
+    "id": "9bd154df0553b2d86757ac3fc11c0a643b802720",
+    "source": "Artshow.com Competitions",
+    "title": "OPA's Student Art Competition - Rockport, MA",
+    "link": "https://artshow.com/juriedshows/Northeast.html#639343183044203235",
+    "summary": "No visual art form detected.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "ea6de29fb8f1954d283a406a2667dadd4be02f9c": {
+    "id": "ea6de29fb8f1954d283a406a2667dadd4be02f9c",
+    "source": "Google: Australian art prizes",
+    "title": "2027 Art Prize T&C's (Copy)",
+    "link": "https://www.nautilusartscentre.com.au/sculpture-award-prospectus",
+    "summary": "2027 Art Prize T&C's (Copy) — Nautilus Arts Centre 0 The Bendigo Community Bank Port Lincoln Art Prize exhibition is an annual event open to all Australian residents. The Port Lincoln Art Prize provides a prestigious competition for the many artists who enter and the opportunity to have their efforts publicly acknowledged with the chance to win cash prizes. The annual Port Lincoln Art Prize commenced in 2008 and has grown and developed into a significant award and exhibition for the region attracting artwork from Australia wide. Entries are invited from local, South Australian and interstate artists, working in any 2D and 3D mediums other than photography. Key Dates Entries Open: Mon 14 Dec 2026 Entries Close: Sat 16 Jan 2027 Deliver Your Artwork: Mon 18 Jan to Sat 6 Feb 2027 Opening Night & Awards: Fri 12 Feb 2027 Exhibition dates: Sat 13 Feb - Sat 27 Mar Port Lincoln Art Prize 2027 Terms & Conditions ENTER ART PRIZE HERE ALTERNATIVELY ENTRY FORMS CAN PICKED UP FROM -THE NAUTILUS ARTS CENTRE BOX OFFICE OR -PORT LINCOLN VISITOR INFORMATION CENTRE PORT LINCOLN ART PRIZE 2027 The Port Lincoln Art Prize is organised by Nautilus Arts Centre (NAC). The Nautilus Arts Centre and Gallery Shop are owned and operated by the City of Port Lincoln. By entering the Art Prize or submitting artwork for exhibition and/or sale, artists agree to the following: Terms & Conditions of Entry NAC reserves the right to determine the eligibility of artworks and reject entries that do not comply with these Conditions of Entry. All artists will be notified whether their artwork has been selected for exhibition and judging. Final judging will be conducted by an independent judge appointed by the NAC. The judge's decision is final, and no correspondence will be entered into regarding the judging outcome. Entry fees are $40 per Open entry and $22 per Youth entry Prize winners will be announced at the Opening Night Artwork Eligibility The Port Lincoln Art Prize is open to all Australian residents. Artists may submit up to two (2) original artworks in any visual art medium, excluding photography. All artworks must be created and owned by the submitting artist and completed after January 2026. All artworks entered must be available for sale during the exhibition. A commission of 25% will be retained on all sales. All 2D artworks must be ready to hang with flat D-rings and suitable hanging wire attached. All 3D artworks must be stable, able to stand independently and capable of being moved safely. Wall-based works must not exceed 2 square metres (excluding frame). 3D works must not exceed 1m wide, 1m deep, 2m high and 100kg and must fit through a doorway measuring 1.5m wide x 2m high. Each artwork must have a clearly labelled tag attached to the back or underside, including the artist's name and contact details. The Nautilus Arts Centre reserves the right to reject any artwork that is wet, dangerous, unstable, fragile or otherwise deemed unsuitable for exhibition. Artists whose work is selected for exhibition agree not to withdraw their artwork before the exhibition closes. Delivery & Collection Artists are responsible for the delivery and collection of their artwork at their own expense. Unsold artworks must be collected within 7 days of the exhibition closing. Works not collected within this period may become the property of the Nautilus Arts Centre. EXHIBITING & SALE OF ARTWORKS IN THE PORT LINCOLN ART PRIZE 2027 Terms and Conditions of Sale The Port Lincoln Art Prize is organised by Nautilus Arts Centre (NAC). The NAC and Gallery Shop are owned and operated by the City of Port Lincoln. By entering the Port Lincoln Art Prize, artists agree to the following terms: 1. Eligibility & Assessment All works must comply with the Terms and Conditions of Entry as outlined on Entry Form. 2. Pricing and Sales Commission Retail prices are to be agreed upon by both the artist and Council staff. Prices must include GST. A 25% commission will be deducted and retained from t",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "2027-01-16",
+    "amount": "$40",
+    "entry_fee": "",
+    "description": "Nautilus Arts Centre 0 The Bendigo Community Bank Port Lincoln Art Prize exhibition is an annual event open to all Australian residents.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Drawing",
+      "Sculpture",
+      "Photography"
+    ],
+    "first_seen": "2026-12-25",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "7038697063a0b8708ba7d35d9fae65ed7f3326d8": {
+    "id": "7038697063a0b8708ba7d35d9fae65ed7f3326d8",
+    "source": "Instagram: art grants",
+    "title": "Were you chosen this year?",
+    "link": "https://www.instagram.com/p/DhoAsFujYFT/",
+    "summary": "Were you chosen this year?\n\nA prize, a residency, a show: it deserves more than one line in your CV. Type your name on our page, choose the open call, add a photo of the work and save a card for your feed or your story. Free, no sign-up. The photo stays on your device.\n\nThe names come from the organisers' own pages, 11,800 artists so far. If yours is missing, send us the page that names you, and we add it.\n\nWho do you know who was chosen in 2026? Tag them.\n\nshortlisted.art/chosen\n\n#opencall #artistresidency #artprize #artists",
+    "relevant": true,
+    "english": true,
+    "category": "Residency",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "A prize, a residency, a show: it deserves more than one line in your CV.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "115a88b9fc582951f5365a93693d5ebeeb4acd16": {
+    "id": "115a88b9fc582951f5365a93693d5ebeeb4acd16",
+    "source": "Instagram: art grants",
+    "title": "Prisma Art Prize - 21st Edition.",
+    "link": "https://www.instagram.com/p/Dhm--3EAJIR/",
+    "summary": "Prisma Art Prize - 21st Edition.\nSubmission Guidelines\n\nSubmissions are open for the 21st edition of Prisma Art Prize, marking the beginning of our sixth year.\n\nWe welcome artists from around the world, regardless of age, nationality or stage of their career, to submit works of painting, drawing and engraving, of any size and on any support.\n\nSwipe through the slides to discover the submission guidelines, entry fees, selection process, awards and key dates.\n\nFollowing our fifth annual exhibition, “Corrispondenze”, at palazzomerulana in Rome, the sixth year of Prisma Art Prize brings together new partners and an expanded programme of opportunities for artists.\n\nAlongside the €3,000 ARTup Prize and the €500 Prisma Cash Prize, the programme includes solo and group exhibitions, artist residencies in Italy and Tunisia, catalogue publication and interviews.\n\nThe sixth year will culminate in a group exhibition in Rome in May 2028.\n\nDeadline: 2 April 2027\n\nFor full details and to submit your work, visit our website through the link in bio.\n\n#PrismaArtPrize #ContemporaryPainting #ArtPrize #OpenCall #CallForArtists",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "2027-04-02",
+    "amount": "",
+    "entry_fee": "",
+    "description": "Submission Guidelines Submissions are open for the 21st edition of Prisma Art Prize, marking the beginning of our sixth year.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Painting",
+      "Drawing"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "b0b01ed453abc2ae148ad4737b782d10f06162ed": {
+    "id": "b0b01ed453abc2ae148ad4737b782d10f06162ed",
+    "source": "Instagram: art grants",
+    "title": "We are looking for a muralist who would want to paint the stairwell down to the pottery studio.",
+    "link": "https://www.instagram.com/p/DhoeItUH-7I/",
+    "summary": "We are looking for a muralist who would want to paint the stairwell down to the pottery studio.\n\nWe want the murals theme to be centered around the community within a pottery, studio. People throwing people hand building adults, children and older studio members of all kinds. \n\nIf you are interested reach out to me either through DM or my email at lydigrover21280@gmail.com \n\nThe open call is for anyone who wants to paint whether you are in high-school college or a community member. \n\nPlease send to all your friends and neighbors who might be interested.\n\n#opencall \n#artopencall",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "int the stairwell down to the pottery studio.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Painting",
+      "Ceramics"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "4025571a95ffacf83ab9698b7aecc7117755c740": {
+    "id": "4025571a95ffacf83ab9698b7aecc7117755c740",
+    "source": "Instagram: art grants",
+    "title": "OpenCall",
+    "link": "https://www.instagram.com/p/DhnxkAiOGDn/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed"
+  },
+  "0238eef52bdf9666d6752b5b2d72599889993ef0": {
+    "id": "0238eef52bdf9666d6752b5b2d72599889993ef0",
+    "source": "Instagram: art grants",
+    "title": "OpenCall",
+    "link": "https://www.instagram.com/p/DhntYp0xOSx/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "4025571a95ffacf83ab9698b7aecc7117755c740"
+  },
+  "4ebb2dfd072ce9efc7e814cc3d1b10505a56101d": {
+    "id": "4ebb2dfd072ce9efc7e814cc3d1b10505a56101d",
+    "source": "Instagram: art grants",
+    "title": "OpenCall",
+    "link": "https://www.instagram.com/p/DhnqPNUhfQf/",
+    "summary": "No opportunity signal found.",
+    "relevant": false,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "curator": "",
+    "judge": "",
+    "art_forms": [],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "4025571a95ffacf83ab9698b7aecc7117755c740"
+  },
+  "dc244efe852897915a42c2d27b02da6622c8922f": {
+    "id": "dc244efe852897915a42c2d27b02da6622c8922f",
+    "source": "Instagram: art grants",
+    "title": "Check out the details of this open call and discover many other art opportunities on our website: w",
+    "link": "https://www.instagram.com/p/Dhno_M-utJp/",
+    "summary": "Source: Instagram #artopencall\nCheck out the details of this open call and discover many other art opportunities on our website:  www.artenda.net (link in bio)\n\nSave this so you don’t miss the deadline.\n\nSend it to a friend who should apply.\n\n#artopencall #callforartists #artistresidency #artgrants #artistopportunities",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "er many other art opportunities on our website: www.artenda.net (link in bio) Save this so you don’t miss the deadline.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "suppressed",
+    "superseded_by": "a126cf5f8afd31f4ba38bbaf6dd7eb0acad7997d"
+  },
+  "a03c7f8ed25b671dc17672866403ad7a9572b279": {
+    "id": "a03c7f8ed25b671dc17672866403ad7a9572b279",
+    "source": "Instagram: art grants",
+    "title": "Open Call: Abstract Art 2027 🎨🖌🖍✏️",
+    "link": "https://www.instagram.com/p/DhnX6xTiDtK/",
+    "summary": "Open Call: Abstract Art 2027 🎨🖌🖍✏️\n\nThis open call is open to visual artists from all over the world, regardless of age, gender, or cultural background.\n\n🔴 The theme focuses on Abstract Art, including painting and drawing. By \"abstract,\" we mean any work that is non-representational and cannot be traced back to a clearly defined subject.\n\n🔴 Applications must be submitted through Google Form, available via the link in our Instagram bio. Submissions received outside of this form will not be considered.\n\nSelected artists will be featured in a book dedicated to Abstract art, showcasing the best artists of 2027 as chosen by the staff of Soft Art Magazine.\n\n🔴 Deadline January 31st,2027.\n\nPlease make sure to complete all fields marked with an asterisk (*).\n\n#opencall #artopencall #painting #drawing #pantingopencall",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "eligible",
+    "location_scope": "Australia",
+    "eligibility_note": "",
+    "deadline": "2027-01-31",
+    "amount": "",
+    "entry_fee": "",
+    "description": "This open call is open to visual artists from all over the world, regardless of age, gender, or cultural background.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Painting",
+      "Drawing"
+    ],
+    "first_seen": "2026-12-14",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "0a37b6aa768b9d88909b0b0f564d81b099f61cec": {
+    "id": "0a37b6aa768b9d88909b0b0f564d81b099f61cec",
+    "source": "Instagram: art grants",
+    "title": "WHAT A YEAR 🫪 I cannot thank you all enough for being here and supporting us 🥹 we're going into 2027",
+    "link": "https://www.instagram.com/p/DhnyN-nIMNg/",
+    "summary": "WHAT A YEAR 🫪 I cannot thank you all enough for being here and supporting us 🥹 we're going into 2027 stronger than ever!!\n\nWe can't wait to support more artists and also do more projects 🎉🎉 see you in 2027!!\n\n#2026wrapped #artgrant #nonprofitwork #artcommunity",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "",
+    "amount": "",
+    "entry_fee": "",
+    "description": "ing here and supporting us 🥹 we're going into 2027 stronger than ever!!",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "f257e00dc49608a7f68e775e346efeb49dbbc3ca": {
+    "id": "f257e00dc49608a7f68e775e346efeb49dbbc3ca",
+    "source": "Instagram: art grants",
+    "title": "Three open calls worth your evening, each checked on the organiser's own page this week.",
+    "link": "https://www.instagram.com/p/Dhnu1_HlCGE/",
+    "summary": "Three open calls worth your evening, each checked on the organiser's own page this week.\n\nSony World Photography Awards, series competition, closes 12 Jan at 16.00 GMT. International Ceramics Competition Mino, closes 29 Jan at 5 p.m. Japan time. Pollock-Krasner Foundation Grant, open all year.\n\nRead the conditions before you apply. At Sony, the $25,000 goes to the overall winner only. At Mino there is no registration fee, but you pay to ship and insure your work. Pollock-Krasner is for painting, sculpture and works on paper, and asks for 10 exhibitions in the past 10 years.\n\nEvery call is read against your own record on Artelier Business. Free account, link in bio.\n\nEn français. Trois appels à candidatures, vérifiés sur le site de chaque organisateur. Lien dans la bio.\n\n#opencall #artistopportunities #artgrant #ceramics #artelierbusiness",
+    "relevant": true,
+    "english": true,
+    "category": "Prize",
+    "au_eligibility": "unclear",
+    "location_scope": "International",
+    "eligibility_note": "",
+    "deadline": "2027-01-12",
+    "amount": "$25,000",
+    "entry_fee": "",
+    "description": "on the organiser's own page this week.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Painting",
+      "Drawing",
+      "Sculpture",
+      "Photography",
+      "Ceramics"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "77714ab72087e527dceb628c3852713fede0f480": {
+    "id": "77714ab72087e527dceb628c3852713fede0f480",
+    "source": "Instagram: art grants",
+    "title": "Solo Exhibition",
+    "link": "https://www.instagram.com/p/DhntqhAjsml/",
+    "summary": "Solo Exhibition\r\n\r\nDeadline: Jan 31, 2027\r\nEligibility: International\r\n\r\nFull details at deadlinecalls.com 🔗\r\n\r\n#opencall #callforartists #artopportunity #artgrant #artistcall",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "International",
+    "eligibility_note": "",
+    "deadline": "2027-01-31",
+    "amount": "",
+    "entry_fee": "",
+    "description": "Deadline: Jan 31, 2027 Eligibility: International Full details at deadlinecalls.com 🔗 #opencall #callforartists #artopportunity #artgrant #artistcall",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "b4a318a217711f0ba7bbeee3b03cf841c239ff0f": {
+    "id": "b4a318a217711f0ba7bbeee3b03cf841c239ff0f",
+    "source": "Instagram: art grants",
+    "title": "A grant for your next work.",
+    "link": "https://www.instagram.com/p/Dhnb_92TwGp/",
+    "summary": "A grant for your next work.\n\nCafe Royal Foundation offers up to $10,000.\nDeadline: February 1, 2027.\n\nSave this post. Apply through the link in bio: artfreeway.com\n\n#OpenCall #CallForArtists #ArtOpportunities #ArtistsOfInstagram #ArtGrant",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "Unknown",
+    "eligibility_note": "",
+    "deadline": "2027-02-01",
+    "amount": "$10,000",
+    "entry_fee": "",
+    "description": "Cafe Royal Foundation offers up to $10,000.",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "f71f5670514bbf7835798356d6ad8eaec593a594": {
+    "id": "f71f5670514bbf7835798356d6ad8eaec593a594",
+    "source": "Instagram: art grants",
+    "title": "Shotput/Cove Park: Sidekick Residency 2027 for Duos",
+    "link": "https://www.instagram.com/p/Dhm2vDdjtzZ/",
+    "summary": "Shotput/Cove Park: Sidekick Residency 2027 for Duos\r\n\r\nDeadline: Jan 15, 2027\r\nEligibility: International\nLocation: Cove Park, Scotland, UK\r\n\r\nFull details at deadlinecalls.com 🔗\r\n\r\n#opencall #callforartists #artopportunity #artgrant #artistcall\n\n📷 Photo: ketan rajput / Unsplash",
+    "relevant": true,
+    "english": true,
+    "category": "Residency",
+    "au_eligibility": "unclear",
+    "location_scope": "International",
+    "eligibility_note": "",
+    "deadline": "2027-01-15",
+    "amount": "",
+    "entry_fee": "",
+    "description": "s Deadline: Jan 15, 2027 Eligibility: International\nLocation: Cove Park, Scotland, UK Full details at deadlinecalls.com 🔗 #opencall #callforartists #artopportunity #artgrant #artis",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": false,
+    "status": "active"
+  },
+  "5a21f5f607e0ab3511f857f7efd3c14ffc6e23c8": {
+    "id": "5a21f5f607e0ab3511f857f7efd3c14ffc6e23c8",
+    "source": "Instagram: art grants",
+    "title": "Up to $5,000 for work that speaks up for animals",
+    "link": "https://chancehub.ai/project/culture-animals-foundation-2027-grants/",
+    "summary": "Up to $5,000 for work that speaks up for animals\n\nThe Culture & Animals Foundation 2027 grants offer up to $5,000, paid directly to individuals, for scholars and artists whose research, creativity or performance raises public awareness of animal rights. Founded in 1985, the foundation has backed this work for over forty years; in 2026 it received 658 applications and selected fourteen projects.\n\nScholars and artists in any country can apply, with materials in English. Your project must already be in progress and finish within twelve months of funding. Prepare a CV, a detailed budget and timeline, proof of the work in progress, and a reference.\n\nApplications open at 9:00 a.m. EST on 4 January 2027 and close at midnight EST on 17 January 2027, capped at 200 applications and closing early when full. Results arrive by mid-March.\n\nFull brief: https://chancehub.ai/project/culture-animals-foundation-2027-grants/\nRunning an open call? Submit it free: chancehub.ai/submit\n\n#opencall #artgrant #animalrights #researchgrant #ChanceHub\nImages sourced online. DM us and we'll take them down.",
+    "relevant": true,
+    "english": true,
+    "category": "Other",
+    "au_eligibility": "unclear",
+    "location_scope": "International",
+    "eligibility_note": "",
+    "deadline": "2027-01-04",
+    "amount": "$5,000",
+    "entry_fee": "",
+    "description": "The Culture & Animals Foundation 2027 grants offer up to $5,000, paid directly to individuals, for scholars and artists whose research, creativity or performance raises public awar",
+    "curator": "",
+    "judge": "",
+    "art_forms": [
+      "Visual Arts"
+    ],
+    "first_seen": "2027-01-01",
+    "closing_soon_sent": true,
     "status": "active"
   },
   "__dedup_index__": {
@@ -43366,7 +44073,7 @@
     "accelerator|community|district|improvement": "0d8ef9a7799eae7d65e8c0f8db66586d0d00c8fa",
     "lanterns|light|performers|wanted": "61ad60657beaa1630256849bbd836436742c9650",
     "affection|objects": "0bcbd898d44f922ef71e7b9d897f0021cea2c767",
-    "gallery|grid|photo|photography|year": "aed8dd716967c3cf88658d3f4ae0a6465e0953d0",
+    "gallery|grid|photo|photography|year": "6fa445cc49f5b59653422655e8821d0ebe1edafd",
     "business|development|digital|first|fund|nations": "0c001b8edb26b8339b9aaa92451cf37c555432ad",
     "air|in|plein|smokies|tn|townsend": "512640819f685ff0fc602b8ad0f787538c93c145",
     "columba|s|st": "11f55524475c95f0ec4cf7e4fa3f6987753f8329",
@@ -43493,7 +44200,7 @@
     "31|apply|book|deadline|i|is|january|m|producing|this|to|wri": "51c8e0e78f7ee2ccbe45c456863c0b9f686e5cfd",
     "beyond|boundaries|collective|exploring|in|join|nature|second": "506d39d370bf74bea005b36f1035ce8fbb3b4088",
     "at|choice|fronteer|have|judge|received|s|thank|thrilled|to|you": "ec1b01f664647587610f7845c04f2ebee86cc7d8",
-    "abstract": "961348594b891221ac3c54d57147528ac978d97c",
+    "abstract": "a03c7f8ed25b671dc17672866403ad7a9572b279",
     "accepting|is|municipal|museum|now|proposals|taichung": "d24aa2a79e7efdc3b3f33c1e1b201d1aaaa468e8",
     "activities|beautiful|s|set|such|today|up": "c41ce0a6f0d6e7af1ab769c2b0a345b94c05f251",
     "check|mean|our|out|whilespace": "63fadce08e40192ecdc8cba10c269a1c4a8cbd6a",
@@ -43657,7 +44364,7 @@
     "21|600|per|residency|rijksakademie|stipend|year": "04a91687504df9841cb6ed26876ed21eb5e2a0af",
     "back|before|died|family|go|he|his|is|keeping|money|oliver|said|th|to|tree|wanted": "67c1be214dd744dd93104f56632d5f0c3f2cd6bb",
     "audet|by|kathryn|solo|woven": "8c7b492b8a0fe1e6d37e882f640905a92154f916",
-    "c|copy|s|t": "6428e806aad690aac9e7d4d2c425a0e7ab1b7f33",
+    "c|copy|s|t": "ea6de29fb8f1954d283a406a2667dadd4be02f9c",
     "homiens|photography": "1982e48bef7107855492cf67aa34b5fe91e07053",
     "000|5|ceramic|jpy|one|work": "fca22d3c8646bb16f922ab63f431b8907864444c",
     "000|5|8|ajout|avant|croche|d|et|exposition|gagner|janvier|le|new|nouvel|personnelle|sur|une": "00e8df7fcc757de0e4eab8f8e46961e963ff0488",
@@ -43730,6 +44437,26 @@
     "am|end|i|note|on|this|thrilled|to": "6086fe9502963469a043fff4d78fc54dc0fe05c3",
     "det|dissemination|kulturr|production|visual": "072eef5d606a81bc7d679f2addab282d19ad498b",
     "amp|foundation|g|mamidakis": "195a696b45453a3f71a5a4459b8f38bbc762c372",
-    "basavaraj|mamatha|meet": "71aa2cfe4b96e5b662c18ffb417c3ff88619af0f"
+    "basavaraj|mamatha|meet": "71aa2cfe4b96e5b662c18ffb417c3ff88619af0f",
+    "grey|in|reflections": "0d11e384216afff7d11df954c0b066f9db68eb87",
+    "light|shadow": "5b0490339162451807551e4cacc70b4973330628",
+    "18|contest|free|illustration|juggernart": "f17592441524cd2791bbf3c7c26f0a0c347ff203",
+    "lester|youth": "aa22d0a8ba4bb7758e1fcb8857d295ebc2e53def",
+    "bba|photography": "2dceb4c6234ee97b76167e2a4f29c728abf56d64",
+    "company|eurostars|hotel|jerez|photography": "83d683f22915f2083d393ed247e58eb8d8c05dbb",
+    "collection|contest|design|dress|founding|s01|wololoom": "3fbb7d38ed288ec37f737d3d68791caf27454706",
+    "april|berlin|gallery|huge": "ac153c44d178d38f628ac34b2c543478090966c0",
+    "arrival|brighton|gallery|showcase": "f25b14433be64b0a89dafb215dbe20f83f95365a",
+    "ma|opa|rockport|s|student": "9bd154df0553b2d86757ac3fc11c0a643b802720",
+    "chosen|this|were|year|you": "7038697063a0b8708ba7d35d9fae65ed7f3326d8",
+    "21st|prisma": "115a88b9fc582951f5365a93693d5ebeeb4acd16",
+    "are|down|looking|muralist|paint|pottery|stairwell|studio|to|want|we|who|would": "b0b01ed453abc2ae148ad4737b782d10f06162ed",
+    "opencall": "4025571a95ffacf83ab9698b7aecc7117755c740",
+    "all|being|cannot|enough|going|here|i|into|re|supporting|thank|us|we|what|year|you": "0a37b6aa768b9d88909b0b0f564d81b099f61cec",
+    "calls|checked|each|evening|on|organiser|own|page|s|this|three|week|worth|your": "f257e00dc49608a7f68e775e346efeb49dbbc3ca",
+    "solo": "77714ab72087e527dceb628c3852713fede0f480",
+    "grant|next|work|your": "b4a318a217711f0ba7bbeee3b03cf841c239ff0f",
+    "cove|duos|park|residency|shotput|sidekick": "f71f5670514bbf7835798356d6ad8eaec593a594",
+    "000|5|animals|speaks|that|to|up|work": "5a21f5f607e0ab3511f857f7efd3c14ffc6e23c8"
   }
 }
